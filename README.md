@@ -3,9 +3,11 @@
 Gen AI Router（ローカルで生成 AI のモデルをジョブとして動かすサーバー）を使って作った、小さなサンプルの置き場です。
 どれも、Gen AI Router の評価のために作った**非商用**の作品です。
 
+**ブラウザで遊ぶ：https://yottokx.github.io/genai-router-samples/**
+
 | フォルダ | 内容 |
 |---|---|
-| [natsuakari](natsuakari/) | 『夏灯 -なつあかり-』— フルボイスのノベルゲーム。立ち絵・CG・背景・BGM・主題歌・効果音・ボイスを、すべて Gen AI Router のモデルで生成。ブラウザだけで遊べる |
+| [natsuakari](natsuakari/) | 『夏灯 -なつあかり-』— フルボイスのノベルゲーム。立ち絵・CG・背景・BGM・主題歌・効果音・ボイスを、すべて Gen AI Router のモデルで生成。ブラウザだけで遊べる（[遊ぶ](https://yottokx.github.io/genai-router-samples/natsuakari/game/)） |
 
 ## ライセンスについて
 
