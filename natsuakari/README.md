@@ -59,6 +59,8 @@ python tools/process_audio.py         # 音をゲーム用に変換
 
 ## クレジット・ライセンス
 
+コードは MIT License（リポジトリ直下の [LICENSE](../LICENSE)）。生成した素材は MIT の対象外で、下のモデルのライセンスに従う。
+
 **非商用作品（Gen AI Router の評価用）。** 遊ぶ人向けのクレジットとライセンスの説明は [game/README.md](game/README.md) にある。
 
 - シナリオ・プログラム：Claude（Anthropic）

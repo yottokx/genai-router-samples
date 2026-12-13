@@ -9,6 +9,9 @@ Gen AI Router（ローカルで生成 AI のモデルをジョブとして動か
 
 ## ライセンスについて
 
+ソースコード（ゲームのエンジン、HTML・CSS・JavaScript、生成用の Python スクリプトなど）は [MIT License](LICENSE) です。
+
+生成 AI で作った素材（`*/game/img/` と `*/game/audio/` の画像・音楽・効果音・音声）は、MIT License の対象外です。
 各サンプルの生成物には、生成に使ったモデルのライセンスが関わります。詳しくは、それぞれのフォルダの README を見てください。
 
 - 画像の一部に使った Qwen-Image-2.1-Turbo は、Qwen Research License により、非商用で、研究または評価の用途に限って使えます。そのため、このリポジトリの生成物は、商用の目的には使えません。
