@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license applies to the source code in this repository (for example the
-game engine, HTML/CSS/JavaScript, and the Python generation scripts).
-
-It does NOT apply to the AI-generated assets (images, music, sound effects and
-voices under */game/img/ and */game/audio/). Those assets are provided for
-non-commercial use only, made to evaluate Gen AI Router, and are subject to
-the licenses of the models that generated them. See each sample's README for
-details.
