@@ -1,7 +1,18 @@
 # Gen AI Router samples
 
-Gen AI Router（ローカルで生成 AI のモデルをジョブとして動かすサーバー）を使って作った、小さなサンプルの置き場です。
+> **AI エージェントから Gen AI Router を使ったサンプル集です。**
+> Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、作りたいものを伝えて、あとは Claude に作らせました。
+> Claude は Gen AI Router のソースコードを読んでいません。MCP と、Gen AI Router 自身が返す説明だけで、使い方を覚えて使いこなしました。
+
+Gen AI Router は、生成 AI のモデル（画像・音声・音楽など）をジョブとして動かすサーバーです。
 どれも、Gen AI Router の評価のために作った**非商用**の作品です。
+
+## AI エージェントは、どう使ったか
+
+1. **MCP で調べる**：Claude が MCP のツール（`list_models`・`get_model`）で、使えるモデルと、それぞれのパラメータ・入力・プロンプトの書き方を調べる。
+2. **API の説明を読む**：大量の生成をまとめて流すために、Gen AI Router が公開している API の説明（`/openapi.json`）を読む。
+3. **スクリプトで生成する**：調べた内容をもとに、Claude が生成の手順（Python スクリプト）を組み立て、API にジョブを送る（ボイス 1,114 本、画像、音楽など）。
+4. **人がしたこと**：作りたいものの指示と、できたものへの注文（声の選び直し、BGM の音量など）だけ。
 
 **ブラウザで遊ぶ：https://yottokx.github.io/genai-router-samples/**
 

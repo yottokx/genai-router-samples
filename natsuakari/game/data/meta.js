@@ -50,13 +50,14 @@ window.GAME_META = {
     ["音楽", "ACE Music v1 Flash（https://acemusic.ai）\nStable Audio 3.0 Medium（Powered by Stability AI）"],
     ["効果音・環境音", "Stable Audio 3.0 Medium（Powered by Stability AI）"],
     ["主題歌", "「夏灯」「灯台の歌」\n作詞 Claude ／ 作曲・歌 ACE Music v1 Flash"],
-    ["制作環境", "Gen AI Router"],
+    ["制作環境", "Gen AI Router（Claude が MCP と API で使用）"],
     ["キャスト", "七瀬 湊 ／ 早瀬 夏帆 ／ 真壁 栞 ／ 灯\n七瀬 ハル ／ 志賀 源三 ／ 汐見 澄子"],
     ["Claudeに指示しただけの人", "yotto", [["X", "https://x.com/yotto69866655"], ["GitHub", "https://github.com/yottokx"]]]
   ],
   // クレジット画面の「ライセンス」欄（自分で書いた固定の HTML）
   licenses: [
     ["この作品について",
+     "本作は、<b>AI エージェントから Gen AI Router を使ったサンプル</b>です。Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、シナリオ・プログラム・絵・音楽・ボイスまで、Claude が作りました。<br>" +
      "本作は<b>非商用</b>の作品です。<b>Gen AI Router の評価のため</b>に作りました。販売や、有料での配布はできません。<br>" +
      "画像の一部に使った Qwen-Image-2.1-Turbo は、Qwen Research License により、非商用で、研究または評価の用途に限って使えるモデルです。"],
     ["画像",

@@ -8,6 +8,7 @@
   body { margin: 0; min-height: 100vh; background: #0f1a2b; color: #e8e2d0; font-family: "Yu Gothic UI", "Hiragino Sans", sans-serif; display: flex; justify-content: center; }
   main { max-width: 760px; padding: 56px 24px; }
   h1 { font-weight: 500; letter-spacing: .08em; margin: 0 0 8px; }
+  .badge { display: inline-block; margin: 6px 0 14px; padding: 4px 14px; border: 1px solid #f0b860; border-radius: 999px; color: #f0b860; font-size: 14px; letter-spacing: .08em; }
   .lead { color: #b8b2a0; line-height: 1.8; margin: 0 0 40px; }
   .card { display: grid; grid-template-columns: 280px 1fr; gap: 24px; align-items: center; padding: 20px; border: 1px solid #2a3a55; border-radius: 10px; background: #13213a; }
   .card img { width: 100%; border-radius: 6px; display: block; }
@@ -23,13 +24,14 @@
 <body>
 <main>
   <h1>Gen AI Router samples</h1>
-  <p class="lead">Gen AI Router のモデルで作った、小さなサンプル集です。どれも、Gen AI Router の評価のために作った非商用の作品です。</p>
+  <p class="badge">AI エージェントから Gen AI Router を使ったサンプル</p>
+  <p class="lead">Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、作りたいものを伝えて、Claude に作らせたサンプル集です。<br>Claude はソースコードを読まず、MCP と Gen AI Router 自身の説明だけで使い方を覚え、絵・音楽・ボイスまで生成しました。どれも、Gen AI Router の評価のために作った非商用の作品です。</p>
 
   <section class="card">
     <img src="natsuakari/game/img/bg/lighthouse_dusk.webp" alt="夕暮れの灯台">
     <div>
       <h2>夏灯 -なつあかり-</h2>
-      <p>瀬戸内の島で過ごす七日間の夏の、フルボイスのノベルゲーム。1 周およそ 1 時間、エンディングは 7 つ。音が出ます。</p>
+      <p>「1 時間ほどのフルボイスのノベルゲームを」と頼んで、Claude が作った作品。瀬戸内の島で過ごす七日間の夏の物語。1 周およそ 1 時間、エンディングは 7 つ。音が出ます。</p>
       <a class="play" href="natsuakari/game/">遊ぶ</a>
       <a class="sub" href="https://github.com/yottokx/genai-router-samples/tree/main/natsuakari">ソースと説明</a>
     </div>

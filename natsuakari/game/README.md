@@ -1,6 +1,9 @@
 # 夏灯 -なつあかり-
 
-> **本作は非商用の作品です。Gen AI Router の評価のために作りました。**
+> **AI エージェントから Gen AI Router を使ったサンプルです。**
+> Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、シナリオ・プログラム・絵・音楽・ボイスまで、Claude が作りました。
+>
+> 本作は非商用の作品です。Gen AI Router の評価のために作りました。
 > 販売や、有料での配布はできません（理由は「[ライセンス](#ライセンス)」にあります）。
 
 瀬戸内の小さな島・凪島で過ごす、七日間の夏のノベルゲームです。
@@ -68,7 +71,7 @@ python -m http.server 8731
 | 音楽 | [ACE Music v1 Flash](https://acemusic.ai)、Stable Audio 3.0 Medium（Powered by Stability AI） |
 | 効果音・環境音 | Stable Audio 3.0 Medium（Powered by Stability AI） |
 | 主題歌「夏灯」「灯台の歌」 | 作詞 Claude ／ 作曲・歌 [ACE Music v1 Flash](https://acemusic.ai) |
-| 制作環境 | Gen AI Router |
+| 制作環境 | Gen AI Router（Claude が MCP と API で使用） |
 | Claudeに指示しただけの人 | yotto（[X](https://x.com/yotto69866655) ・ [GitHub](https://github.com/yottokx)） |
 
 キャスト：七瀬 湊 ／ 早瀬 夏帆 ／ 真壁 栞 ／ 灯 ／ 七瀬 ハル ／ 志賀 源三 ／ 汐見 澄子
