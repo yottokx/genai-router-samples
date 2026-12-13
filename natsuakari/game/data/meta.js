@@ -57,7 +57,7 @@ window.GAME_META = {
   // クレジット画面の「ライセンス」欄（自分で書いた固定の HTML）
   licenses: [
     ["この作品について",
-     "本作は、<b>AI エージェントから Gen AI Router を使ったサンプル</b>です。Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、シナリオ・プログラム・絵・音楽・ボイスまで、Claude が作りました。<br>" +
+     "本作は、<b>AI エージェントから Gen AI Router を使ったサンプル</b>です。Claude（Claude Code）に Gen AI Router の MCP サーバーをつないで作りました。シナリオとプログラムは Claude が書き、絵・音楽・ボイスは Claude の指示で Gen AI Router のモデルが生成しました。<br>" +
      "本作は<b>非商用</b>の作品です。<b>Gen AI Router の評価のため</b>に作りました。販売や、有料での配布はできません。<br>" +
      "画像の一部に使った Qwen-Image-2.1-Turbo は、Qwen Research License により、非商用で、研究または評価の用途に限って使えるモデルです。"],
     ["画像",

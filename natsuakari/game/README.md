@@ -1,7 +1,7 @@
 # 夏灯 -なつあかり-
 
 > **AI エージェントから Gen AI Router を使ったサンプルです。**
-> Claude（Claude Code）に Gen AI Router の MCP サーバーをつなぎ、シナリオ・プログラム・絵・音楽・ボイスまで、Claude が作りました。
+> Claude（Claude Code）に Gen AI Router の MCP サーバーをつないで作りました。シナリオとプログラムは Claude が書き、絵・音楽・ボイスは Claude の指示で Gen AI Router のモデルが生成しました。
 >
 > 本作は非商用の作品です。Gen AI Router の評価のために作りました。
 > 販売や、有料での配布はできません（理由は「[ライセンス](#ライセンス)」にあります）。

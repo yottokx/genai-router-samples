@@ -2,7 +2,7 @@
 
 > **AI エージェントから Gen AI Router を使ったサンプル。**
 > Claude Code に Gen AI Router の MCP サーバーをつなぎ、「1 時間ほどのフルボイスのノベルゲームを作って」と頼んで、
-> シナリオ・プログラム・絵・音楽・ボイスまで、Claude が作った。
+> シナリオとプログラムは Claude が書き、絵・音楽・ボイスは Claude の指示で Gen AI Router のモデルが生成した。
 > Claude は Gen AI Router のソースコードを読まず、MCP（モデルの一覧と使い方）と、Gen AI Router が公開している API の説明だけで使った。
 
 瀬戸内の小さな島「凪島」で過ごす、7日間の夏のノベルゲーム。フルボイス。
