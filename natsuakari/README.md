@@ -67,6 +67,6 @@ python tools/process_audio.py         # 音をゲーム用に変換
 - 画像：Anima Base v1.0（CircleStone Labs Non-Commercial License）／ Qwen-Image-2.1-Turbo（Qwen Research License：非商用の研究・評価用途に限る）
 - ボイス：Irodori-TTS v5 Small（MIT。生成した音声には電子透かしが入っている）
 - 音楽：ACE Music v1 Flash（https://acemusic.ai、ACE Music v1 Flash Community License）／ Stable Audio 3.0 Medium（Powered by Stability AI、Stability AI Community License）
-- Claudeに指示しただけの人：yotto
+- Claudeに指示しただけの人：yotto（[X](https://x.com/yotto69866655) ・ [GitHub](https://github.com/yottokx)）
 - 表記の置き場所：タイトル画面の左下、クレジット画面、ED のスタッフロール（`game/data/meta.js` の `staff` と `licenses`）
 - 生成物を AI モデルの学習に使わない（ACE Music v1 Flash と Stable Audio 3.0 Medium のライセンス）

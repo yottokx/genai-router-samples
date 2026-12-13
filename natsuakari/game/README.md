@@ -69,7 +69,7 @@ python -m http.server 8731
 | 効果音・環境音 | Stable Audio 3.0 Medium（Powered by Stability AI） |
 | 主題歌「夏灯」「灯台の歌」 | 作詞 Claude ／ 作曲・歌 [ACE Music v1 Flash](https://acemusic.ai) |
 | 制作環境 | Gen AI Router |
-| Claudeに指示しただけの人 | yotto |
+| Claudeに指示しただけの人 | yotto（[X](https://x.com/yotto69866655) ・ [GitHub](https://github.com/yottokx)） |
 
 キャスト：七瀬 湊 ／ 早瀬 夏帆 ／ 真壁 栞 ／ 灯 ／ 七瀬 ハル ／ 志賀 源三 ／ 汐見 澄子
 

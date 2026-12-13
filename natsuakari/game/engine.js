@@ -664,7 +664,14 @@
 
   function aboutPanel() {
     const d = h("div", { class: "about" });
-    for (const [k, v] of META.staff) { d.append(h("h3", {}, k)); const p = h("div"); p.innerHTML = escapeHtml(v).replace(/\n/g, "<br>"); d.append(p); }
+    for (const [k, v, links] of META.staff) {
+      d.append(h("h3", {}, k));
+      const p = h("div"); p.innerHTML = escapeHtml(v).replace(/\n/g, "<br>");
+      for (const [label, url] of links || []) {
+        p.append(h("span", { class: "about-sep" }, "・"), h("a", { href: url, target: "_blank", rel: "noopener" }, label));
+      }
+      d.append(p);
+    }
     d.append(h("h3", {}, "遊び方"));
     const p = h("div"); p.innerHTML = "クリック / Enter / Space：次へ　　Ctrl（押している間）：スキップ　　A：オート<br>右クリック：テキスト枠を隠す　　ホイール上 / L：ログ　　Esc：メニューを閉じる<br>セーブは画面右下のメニューから。ブラウザのこのページの保存領域に記録されます。";
     d.append(p);

@@ -42,6 +42,7 @@ window.GAME_META = {
     "ありがとう　見つけてくれて", "いってきます　また　会おうね", "",
     "迷ったら　灯りを見て", "きみは　そこで　照らしてた", "夜が明けたら　波がやんだら", "ただいまって　言えるように"
   ],
+  // [役割, 名前, （あれば）クレジット画面で名前の横に出すリンク [[表示, URL], ...]]
   staff: [
     ["シナリオ・プログラム", "Claude（Anthropic）"],
     ["キャラクター・背景・イベントCG", "Anima Base v1.0（CircleStone Labs）\nQwen-Image-2.1-Turbo（Qwen）"],
@@ -51,7 +52,7 @@ window.GAME_META = {
     ["主題歌", "「夏灯」「灯台の歌」\n作詞 Claude ／ 作曲・歌 ACE Music v1 Flash"],
     ["制作環境", "Gen AI Router"],
     ["キャスト", "七瀬 湊 ／ 早瀬 夏帆 ／ 真壁 栞 ／ 灯\n七瀬 ハル ／ 志賀 源三 ／ 汐見 澄子"],
-    ["Claudeに指示しただけの人", "yotto"]
+    ["Claudeに指示しただけの人", "yotto", [["X", "https://x.com/yotto69866655"], ["GitHub", "https://github.com/yottokx"]]]
   ],
   // クレジット画面の「ライセンス」欄（自分で書いた固定の HTML）
   licenses: [

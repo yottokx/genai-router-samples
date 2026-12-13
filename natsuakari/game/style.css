@@ -242,3 +242,4 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* タイトル画面の左下の注記（非商用・使用表記） */
 #title .title-note { position: absolute; z-index: 2; left: 24px; bottom: 42px; font-size: 12px; line-height: 1.7; letter-spacing: .06em; color: rgba(232,226,208,.72); text-shadow: 0 1px 3px rgba(0,0,0,.8); }
 #title .title-note a { color: inherit; }
+.about .about-sep { margin: 0 .5em 0 .9em; color: var(--dim); }
