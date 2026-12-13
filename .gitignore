@@ -1,0 +1,13 @@
+# 生成途中のファイル（生の画像・音声、候補、ログ）。大きく、公開する必要もない
+natsuakari/work/
+# 聴き比べページ（work/ の音声を参照するので、リポジトリでは動かない）
+natsuakari/voice_compare.html
+
+# 手元の開発用の設定
+.claude/
+**/.claude/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

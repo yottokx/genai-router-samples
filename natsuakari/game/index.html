@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夏灯 -なつあかり-</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="layer-bg"></div>
+  <div id="layer-sprites"></div>
+  <div id="layer-cg"></div>
+  <div id="layer-fx"></div>
+
+  <div id="textbox" class="hidden">
+    <div id="namebox"></div>
+    <div id="text"></div>
+    <div id="next-mark"></div>
+    <nav id="quickmenu">
+      <button data-act="log">ログ</button>
+      <button data-act="auto">オート</button>
+      <button data-act="skip">スキップ</button>
+      <button data-act="qsave">Qセーブ</button>
+      <button data-act="qload">Qロード</button>
+      <button data-act="save">セーブ</button>
+      <button data-act="load">ロード</button>
+      <button data-act="config">設定</button>
+      <button data-act="hide">隠す</button>
+      <button data-act="title">タイトル</button>
+    </nav>
+  </div>
+
+  <div id="choices" class="hidden"></div>
+  <div id="chapter" class="hidden"><span></span></div>
+  <div id="mode-indicator"></div>
+
+  <div id="movie" class="hidden">
+    <div class="movie-imgs"></div>
+    <div class="movie-logo"><div class="logo-main">夏灯</div><div class="logo-sub">― なつあかり ―</div></div>
+    <div class="movie-credit"></div>
+    <div class="movie-roll"><div class="roll-inner"></div></div>
+    <div class="movie-skip">クリックでスキップ</div>
+  </div>
+
+  <div id="ending-card" class="hidden"><div class="end-label">END</div><div class="end-name"></div></div>
+
+  <div id="title" class="hidden">
+    <div class="title-bg"></div>
+    <div class="title-logo"><div class="logo-main">夏灯</div><div class="logo-sub">― なつあかり ―</div></div>
+    <nav class="title-menu">
+      <button data-act="start">はじめから</button>
+      <button data-act="continue">つづきから</button>
+      <button data-act="qload">クイックロード</button>
+      <button data-act="gallery">ギャラリー</button>
+      <button data-act="music">ミュージック</button>
+      <button data-act="endings">エンディング</button>
+      <button data-act="config">設定</button>
+      <button data-act="about">クレジット</button>
+    </nav>
+    <div class="title-note">非商用作品（Gen AI Router の評価用）<br>Music: <a href="https://acemusic.ai" target="_blank" rel="noopener">ACE Music v1 Flash</a> ・ Powered by Stability AI</div>
+    <div class="title-progress"></div>
+  </div>
+
+  <div id="panel" class="hidden">
+    <div class="panel-head"><h2></h2><button class="panel-close">閉じる</button></div>
+    <div class="panel-body"></div>
+  </div>
+
+  <div id="viewer" class="hidden"></div>
+  <div id="confirm" class="hidden"><div class="confirm-box"><p></p><div><button data-v="1">はい</button><button data-v="0">いいえ</button></div></div></div>
+
+  <div id="boot">
+    <div class="logo-main">夏灯</div>
+    <div class="logo-sub">― なつあかり ―</div>
+    <p class="boot-note">音が出ます（ボイス・BGM）。</p>
+    <p class="boot-click">クリックしてはじめる</p>
+  </div>
+</div>
+<script src="data/script.js"></script>
+<script src="data/meta.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

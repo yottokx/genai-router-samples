@@ -1,0 +1,861 @@
+# ============================================================
+# 30_akari.txt  灯ルート（トゥルールート）
+# 入口：*akari_route（4日目の夜、選択肢③「灯台へ行く」の直後）
+# ============================================================
+
+*akari_route
+@bgm stop
+@amb night_insects
+@bg road_night fade
+気づいたときには、玄関の引き戸を開けていた。
+@se door_slide
+ばあちゃんの「どこへ行くんね」という声が、背中で小さくなる。
+海沿いの道には、街灯がぽつぽつと三つしかない。
+その先は、真っ暗な岬だ。
+@se running
+走る理由なんて、うまく説明できない。
+ただ、夕暮れのあいだしか会えないはずの誰かが、今夜もあそこにいる気がした。
+@amb waves
+@bg lighthouse_night slow
+@bgm akari_theme
+灯りの消えた灯台は、夜空に白い影だけを浮かべていた。
+その手すりのところに、もっと白い何かが揺れている。
+@show akari surprised center ghost
+akari「[surprised, breathy]……みーくん？」
+akari:smile「[soft giggle][playful, warm]夜に来たの、はじめてだね。不良だ」
+minato「[out of breath, casual]……昼間は、会えないから」
+akari:blush「[bashful, soft]そっか。……会いに来てくれたんだ」
+夜の灯は、夕方に見るよりも輪郭が淡かった。
+月の光が、彼女の肩のあたりを少しだけ透かしている気がして、俺は目をこすった。
+akari:normal「[gentle, curious]座ろ？　ここ、星がすごいんだよ。島でいちばん」
+@cg cg_akari_night fade
+手すりの根もとに、並んで腰を下ろした。
+本当に、すごい星だった。東京の空には、こんなにたくさんの点は打たれていない。
+akari「[dreamy, soft]あれが夏の大三角。それで、あっちのぼんやりしたのが、天の川」
+minato「[quiet, amused]詳しいんだな」
+akari「[playful]ずーっとここにいるからね。星くらいしか、数えるものないもん」
+冗談めかした声なのに、最後のところだけ、少し沈んで聞こえた。
+しばらく、二人とも黙って空を見ていた。
+やがて灯が、小さな声で何かを口ずさみはじめる。
+akari「[soft, singing, wistful]迷ったら、灯りを見て。[brief pause]わたしは、ここで、照らしてる……」
+その節を聞いた瞬間、頭の奥で、別の声が重なった。
+@bgm memory
+@se heartbeat
+kid_akari「[cheerful, childlike]みーくん、いっしょに歌お！　夜が長くても、波が高くても！」
+夕焼け。小さな手。潮のにおい。
+誰かの手を握っていた。そんな感触だけが、急に、指先によみがえる。
+@bgm akari_theme
+minato「[startled, hushed]……その歌」
+akari「[curious, gentle]ん？　知ってるの？」
+minato「[confused, quiet]夜凪ラジオで、毎週リクエストされてる曲だ。誰も音源を見つけられてない」
+akari「[surprised, then wistful]へえ……。わたしも、どこで覚えたのか分かんないの。気づいたら歌えた」
+akari「[soft, dreamy]でも、好きな歌。誰かに、何回も歌ってあげた気がする」
+灯はそう言って、膝の上に置いた俺の手に、そっと自分の手を重ねた。
+冷たかった。
+真夏の夜なのに、海の底の石みたいに、ひんやりとしていた。
+minato「[worried, gentle]……冷えてるぞ。寒くないのか」
+akari「[light laugh][playful]みーくんの手があったかいんだよ。ちょっとだけ、借りてていい？」
+返事のかわりに、その手を握り返した。
+灯は驚いたように目を丸くして、それから、ひどく嬉しそうに笑った。
+@bg lighthouse_night fade
+@show akari smile center ghost
+akari「[gentle, warm]もう遅いよ。おばあちゃん、心配してる」
+minato「[hesitant]……明日も、来ていいか」
+akari「[soft, affectionate]夕方なら、いつでも。わたし、ここにいるから」
+akari:sad「[quiet, wistful]……ここにしか、いられないから」
+最後の言葉は、波の音にまぎれるほど小さかった。
+聞き返そうとして振り返ると、手すりの前には、もう誰もいなかった。
+@hide all
+@bgm stop
+@amb stop
+@bg room_night fade
+@amb night_insects
+その夜、俺は布団の中で、ずっと自分の右手を見ていた。
+冷たい手の感触が、いつまでも消えなかった。
+
+# ------------------------------------------------------------
+# 5日目
+# ------------------------------------------------------------
+*a_day5
+@amb stop
+@bg black fade
+@chapter 八月十四日（金）
+@bg room_day fade
+@amb cicadas
+@bgm morning
+朝から蝉がうるさい。
+ほとんど眠れなかった頭で、俺は昨夜の歌のことを考えていた。
+迷ったら、灯りを見て。
+あの節を、俺は知っている。知っているのに、どこで聞いたのか思い出せない。
+そもそも俺は、七歳までのこの島のことを、ほとんど覚えていないのだ。
+（……写真、とか）
+ばあちゃんの家なら、古いアルバムくらいあるはずだ。
+@bg living_day fade
+@show haru normal center
+haru「[warm, gentle]おはよう、湊。顔色が悪いねえ。ちゃんと寝たんね？」
+minato「[tired, casual]まあ、それなりに。……ばあちゃん、昔のアルバムってある？」
+haru:normal「[slightly surprised, gentle]アルバム？　押し入れの上の段に、箱ごとあるけど……どうしたんね、急に」
+minato「[casual, evasive]いや、ちっちゃい頃の自分がどんなだったか、ちょっと見たくなって」
+haru:smile「[fond, light chuckle]そりゃあ、かわいかったよ。泣き虫でねえ」
+ばあちゃんは笑ったが、その目が一瞬だけ、居間の仏壇のほうに泳いだのを、俺は見逃さなかった。
+@hide all
+押し入れの上の段は、ほこりと樟脳のにおいがした。
+@se paper
+古い菓子箱の中に、アルバムが三冊。
+ページをめくるたびに、見覚えのあるような、ないような景色が出てくる。
+港で泣いている赤ん坊の俺。浜で砂まみれになっている俺。
+そして、三冊目の最後のページで、手が止まった。
+@bgm stop
+@se heartbeat
+@cg cg_photo slow
+@bgm memory
+灯台の前で、三人の子どもが笑っていた。
+いちばん左で、半べそをかいているのが俺だ。
+真ん中は、日焼けしたショートカットの女の子。この勝ち気な顔は、たぶん夏帆だ。
+そして、右端。
+長い髪を風に流して、白いワンピースを着た女の子が、俺の手をしっかり握っていた。
+minato「[breathless, whispering]……灯」
+間違いない。十年分、小さくなっているだけで、あの笑い方は、手すりの前の彼女そのものだった。
+写真を裏返すと、鉛筆の丸い字があった。
+みなと・かほ・あかり　灯台にて。
+@se paper
+kid_akari「[cheerful, childlike]みーくん、写真とるよー！　かほちゃんも、ほら、こっち！」
+kid_kaho「[playful, childlike]みーくん、また泣いとる！　カメラが怖いんじゃって！」
+kid_minato「[sniffling, childlike]泣いてないし……」
+kid_akari「[gentle, childlike]だいじょうぶ。手、つないでてあげるから」
+あのときも、灯の手を握っていた。
+あのときの手は、ちゃんと、あたたかかった。
+@bg living_day fade
+@bgm mystery
+@show haru normal center
+アルバムを抱えたまま居間に戻ると、ばあちゃんは縁側の近くに座って、俺を待っていた。
+俺の顔を見て、全部わかったような顔をした。
+minato「[serious, tense]ばあちゃん。この子、誰」
+haru:sad「[quiet, heavy]……やっぱり、それを見つけたんね」
+minato「[pressing, firm]灯って子だろ。俺、この子と毎日遊んでた。……なんで、俺は何も覚えてないんだ」
+minato「[urgent, frustrated]引っ越したって、誰かに言われた気がする。でも、それなら、なんで——」
+なんで、あの子は今、十七歳の姿で、灯台にいるんだ。
+最後の言葉だけは、口に出せなかった。
+haru:serious「[grave, slow]……座りんさい、湊」
+@bgm sad
+haru「[grave, gentle]十年前の、盆の夜じゃ。台風が近づいとってね。あんたらの一家が、次の朝、東京へ発つ日じゃった」
+haru「[heavy, quiet]灯ちゃんは、あんたに灯台を光らせて見せるんじゃ言うて、ひとりで岬へ行ったんよ」
+haru「[trembling, sad]岩場で、波にさらわれてねえ。源三さんが海から引き上げてくれたけど……」
+ばあちゃんは、そこで一度、言葉を切った。
+haru:sad「[choked, quiet]あの子は、それきり目を覚まさんのよ。今も、本土の病院で、眠っとる」
+haru「[apologetic, tearful]あんたはまだ七つで、次の朝には船に乗らんといけんかった。……大人が、みんなで嘘をついたんよ。引っ越したって」
+haru「[tearful, sincere]ごめんねえ、湊。ずっと、言えんかった」
+耳の奥で、キーンと音がした。
+十年。
+あの子は十年、眠っている。
+じゃあ、俺が毎日会っている、あの灯は——。
+minato「[shaken, hushed]……ちょっと、外、出てくる」
+haru「[worried, calling out]湊！」
+@hide all
+@se door_slide
+@se running
+@bg road_day fade
+@amb cicadas
+@bgm stop
+走った。どこへ向かっているのかも分からないまま。
+汗が目に入って、視界がにじんだ。
+@amb waves
+@bg beach_day fade
+@bgm sad
+気づくと、浜に出ていた。
+波打ち際に、見慣れたショートカットの背中が立っていた。
+@show kaho surprised center
+kaho「[surprised, cheerful]あれ、みーくん？　どうしたん、そんな汗だくで——」
+振り返った夏帆の顔から、笑顔が消えた。
+俺の手にある、色あせた写真を見たからだ。
+kaho:sad「[quiet, shaken]……それ」
+minato「[low, serious]ばあちゃんに、全部聞いた。灯のこと」
+kaho:sad「[quiet, sighing]……そっか。[soft sigh]いつか、こうなる気はしとった」
+夏帆は、波打ち際から一歩も動かずに、海を見た。
+kaho「[low, confessing]みーくん、あたしね。あの夜、あかりと一緒に灯台へ行く約束しとったんよ」
+kaho「[shaky, guilty]でも、風がすごくて、雨戸がガタガタいって……怖くて、行けんかった。布団かぶって、寝たふりした」
+kaho:cry「[choked, tearful]あたしが一緒に行っとったら、あかりは落ちんかったかもしれん。……そう思うたら、もう、海に入れんくなった」
+夏帆が海で泳がない理由。
+はしゃいでいるくせに、いつも波打ち際から先に行かない理由。
+kaho「[sniffling, quiet]十年、一回もお見舞いに行けんかった。あかりの顔、見るのが怖くて。……ひどいじゃろ、あたし」
+minato「[gentle, firm]ひどくない。七歳だったんだぞ、お前も」
+minato「[quiet, bitter]それに、ひどいのは俺のほうだ。全部忘れて、十年も、のうのうと」
+kaho:sad「[soft, sniffling]……みーくんは、悪くないよ」
+しばらく、波の音だけが続いた。
+やがて夏帆は、腕で乱暴に目元をぬぐった。
+kaho:normal「[determined, shaky]みーくん。あかりに会いに行こう」
+kaho「[resolute, breathy]明日の朝のフェリーで、本土の病院。……あたしも、ずっと行けんかった。ひとりじゃ、無理じゃったけど」
+kaho:smile「[small, brave smile]ふたりなら、行ける気がする」
+minato「[quiet, resolved]……ああ。行こう」
+その約束をしながら、俺はもう一つのことを考えていた。
+病院で眠っている灯と、灯台にいる灯。
+夏帆に、灯台の灯のことを話すべきなのか、まだ分からなかった。
+@hide all
+@bgm stop
+@amb stop
+@bg road_evening fade
+@amb wind
+日が傾くのを待って、岬へ向かった。
+足が重い。
+何を言えばいいのか、まったく分からない。
+@bg lighthouse_dusk slow
+@amb waves
+@bgm akari_theme
+夕焼けの灯台。手すりの前。
+いつもどおり、灯はそこにいた。
+@show akari smile center
+akari「[cheerful, bright]あ、みーくん！　今日は早いね」
+akari:surprised「[curious, then concerned]……どうしたの？　変な顔」
+minato「[hesitant, quiet]いや……なんでもない」
+嘘だった。灯は、すぐに見抜いた。
+akari:normal「[gentle, teasing]みーくん、昔から嘘つくとき、右の耳さわるよね」
+思わず右耳から手を離す。灯は笑ったが、その笑いはすぐにしぼんだ。
+akari:sad「[quiet, thoughtful]……ねえ。わたしね、最近、ちょっとずつ思い出してることがあるの」
+minato「[careful, gentle]思い出す？」
+akari「[dreamy, uncertain]わたし、誰かを待ってた気がするの。ずっと、ずーっと」
+akari「[soft, wistful]船から、こっちを見てくれる誰か。その人のために、何かしなきゃいけなかった気がする」
+akari:sad「[small, hollow laugh]でも、何をしなきゃいけないのかが、思い出せないんだ。……変だよね」
+喉まで出かかった言葉を、俺は飲み込んだ。
+お前は、十年前から病院で眠っているんだ。
+そんなこと、言えるわけがなかった。
+minato「[gentle, quiet]……変じゃないよ。俺も、思い出せないことだらけだ」
+akari:smile「[relieved, soft]そっか。じゃあ、おそろいだね」
+灯は笑って、また手すりにもたれた。
+夕日が沈んでいく。灯の白いワンピースが、オレンジ色から、だんだん灰色に変わっていく。
+akari「[soft, quiet]今日の夕焼け、きれいだね。……あした、晴れるといいな」
+minato「[quiet]明日は、ちょっと出かける。帰りは夕方になると思う」
+akari:normal「[curious]どこ行くの？」
+minato「[evasive, soft]……本土。会いに行かなきゃいけない人がいる」
+akari:smile「[warm, gentle]そっか。いってらっしゃい。ちゃんと、帰ってきてね」
+帰ってきてね。
+その言葉が、なぜか胸に刺さったまま、抜けなかった。
+@hide all
+@bgm stop
+@amb stop
+
+# ------------------------------------------------------------
+# 6日目
+# ------------------------------------------------------------
+*a_day6
+@bg black fade
+@chapter 八月十五日（土）
+@bg port_day fade
+@amb waves
+@bgm morning
+朝七時のフェリー乗り場は、盆の帰省客でにぎわっていた。
+@show kaho normal center
+kaho「[nervous, cheerful]おはよ、みーくん。……ちゃんと寝れた？」
+minato「[tired]あんまり。お前は」
+kaho:smile「[weak laugh]全然。目、真っ赤じゃろ」
+夏帆は、小さな花束を抱えていた。
+ひまわりと、白いかすみ草。
+kaho:blush「[shy, quiet]あかり、ひまわり好きじゃったけえ。……覚えとってくれるかな」
+@se ferry_horn
+@bg ferry_deck fade
+@amb wind
+@show kaho normal center
+甲板の手すりに並んで、遠ざかる島を見た。
+岬の上に、白い灯台が小さく見える。
+十年前の朝、俺はこの景色を見ていたはずだ。
+光らない灯台を。
+kaho「[quiet, wistful]あの朝ね、あたし、港まで見送りに行ったんよ。みーくん、ずっと灯台のほう見とった」
+kaho:sad「[soft, sad]なんも言わんと、ずっと。……あかりが光らせてくれるの、待っとったんじゃね」
+minato「[quiet, pained]……覚えてない」
+kaho「[gentle]うん。それでいいんよ。たぶん、覚えとったら、みーくん、壊れとった」
+@hide all
+@bgm stop
+@amb stop
+@bg hospital_corridor fade
+病院の廊下は、ひんやりとして、消毒液のにおいがした。
+夏帆が、花束を持つ手に力をこめる。俺も、自分の手のひらが汗ばんでいるのが分かった。
+ナースステーションで名前を告げると、看護師さんが奥の病室を指さした。
+@se knock
+sumiko「[surprised, gentle]……はい」
+引き戸の向こうから、穏やかな女の人の声がした。
+@se door_slide
+sumiko「[startled, then trembling]まあ……。夏帆ちゃん？　それに、あなた……もしかして、湊くん？」
+minato「[nervous, polite]……はい。七瀬湊です。ご無沙汰、しています」
+sumiko「[moved, breathy]大きくなって……。どうぞ、入って。灯も、きっと喜ぶわ」
+@bgm stop
+@bg hospital_room fade
+@cg cg_hospital slow
+@bgm sad
+窓からの光の中で、女の子が眠っていた。
+長い髪。白い頬。
+灯台の灯と、同じ顔だった。
+ただ、その腕は細く、点滴の管がつながれていて、胸がゆっくりと上下しているだけだった。
+十年間。この子は、ここで、ずっと。
+kaho「[trembling, whispering]……あかり」
+夏帆が、ベッドの脇に膝をついた。
+kaho「[choked, tearful]あかり、ごめん。あの夜、一緒に行けんで、ごめん」
+kaho「[sobbing, broken]ずっと来れんで、ごめん。……怖かったんよ。あんたの顔見たら、あたしのせいじゃって、分かってしまうけえ」
+kaho「[crying, sincere]でも、来た。やっと来たよ。……ひまわり、持ってきたんよ。あかり、好きじゃったろ」
+夏帆は、眠る灯の手を両手で包んで、声をあげて泣いた。
+澄子さんが、その背中をそっとなでた。
+sumiko「[gentle, tearful]夏帆ちゃん。あれは、誰のせいでもないの。……来てくれて、ありがとう」
+sumiko「[soft, kind]この子、夏帆ちゃんのこと、大好きだったのよ。いつも『かほちゃんはね』って、そればっかり」
+しばらくして、夏帆が少し落ち着くと、澄子さんは俺のほうを向いた。
+sumiko「[quiet, serious]湊くん。……実はね、最近、この子の容体があまりよくないの」
+sumiko「[heavy, quiet]少しずつ、反応が弱くなってきているって。先生からは、覚悟もしておいてくださいって」
+息が止まりそうになった。
+灯台の灯が、夜ごとに淡くなっていく姿が、頭に浮かんだ。
+sumiko「[soft, hopeful]でもね、不思議なことがあるの。島のラジオ……凪島FMって、ネットでも聞けるでしょう」
+sumiko「[wistful, warm]あの子のお父さんが作った『灯台の歌』っていう曲があってね。昔のことを話す番組で、一度だけ、その曲名が出たことがあったの」
+sumiko「[gentle, trembling]そのとき、この子の脳波が、少しだけ動いたのよ。……だから、わたし、毎週はがきを出してるの。『灯』の名前で」
+夜凪ラジオに届く、灯からのはがき。
+差出人は、この人だったのだ。
+sumiko「[sad, soft laugh]でも、音源がどこにもないのよね。主人の録音、引っ越しのときに島に置いてきてしまって」
+minato「[quiet, determined]……澄子さん。その歌、たぶん、島にあります」
+minato「[firm, gentle]見つけて、流します。灯に、聞かせます」
+澄子さんは、口元を押さえて、何度もうなずいた。
+@bg hospital_room fade
+帰りぎわ、俺はひとりで、ベッドの横に立った。
+眠る灯の手に、そっと触れる。
+あたたかかった。
+灯台の灯の手は、あんなに冷たいのに。こっちの手は、ちゃんと生きている人の温度だった。
+minato「[whispering, gentle]……灯。俺、帰ってきたよ。遅くなって、ごめん」
+minato「[soft, trembling]今度は、ちゃんと待ってるから。……だから、帰ってこい」
+返事は、もちろんなかった。
+でも、握った指先が、ほんの少しだけ動いた気がした。
+@bgm stop
+@bg ferry_deck fade
+@amb wind
+@bgm memory
+帰りのフェリーで、夏帆はずっと黙っていた。
+泣きはらした目で、近づいてくる島を見ていた。
+@show kaho normal center
+kaho「[quiet, hoarse]……みーくん。あたし、行ってよかった」
+kaho:smile「[small, relieved smile]十年ぶりに、息ができた気がする」
+minato「[gentle]……そっか」
+kaho:normal「[serious, gentle]みーくんは？　何か、隠しとるじゃろ。昨日から、ずっと」
+minato「[startled, hesitant]……」
+kaho「[soft, teasing]右の耳。さわっとるよ」
+俺は苦笑いして、手を下ろした。
+そして、灯台の灯のことを、全部話した。
+夕方から夜にしかいない少女。冷たい手。灯台の歌。
+信じてもらえるとは思っていなかった。
+kaho:surprised「[stunned, quiet]……あかりが、灯台におるん？」
+kaho:sad「[shaky, thoughtful]……ううん。信じる。あの子なら、やりそうじゃもん。約束、守ろうとして、ずっと待っとるんよ」
+kaho:cry「[tearful, laughing through tears]ほんま、頑固なんじゃけえ。昔から、言い出したら聞かんの」
+@hide all
+@se ferry_horn
+@bg port_evening fade
+@amb waves
+@bgm shiori_theme
+港に着くと、見覚えのある小柄な影が、桟橋の端で待っていた。
+@show shiori normal center
+shiori「[nervous, polite]あ……七瀬先輩、夏帆先輩。お、おかえりなさい」
+kaho「[surprised]栞ちゃん？　なんでここに」
+shiori:blush「[flustered, hesitant]あの、ハルさんから、お二人が本土の病院に行ったって聞いて……その、心配で」
+港のベンチに座って、栞に、病院でのことを話した。
+「灯」の名前ではがきを送っていたのが、澄子さんだったこと。
+はがきの歌を聞くと、眠っている女の子が、少しだけ反応すること。
+@show shiori surprised center
+shiori「[shocked, breathy]……そんな。あのはがき、そういう……」
+栞は膝の上で手をぎゅっと握って、しばらくうつむいていた。
+やがて顔を上げたとき、その目は、マイクの前に座るときと同じ色をしていた。
+shiori:normal「[determined, steady]先輩。明日の特番、灯台から生放送するつもりだったんです。源三さんには、もう許可をもらってます」
+shiori「[firm, earnest]そこで、その歌、流します。……絶対に、見つけて、流します」
+shiori「[resolute, soft]眠っている人にまで、ちゃんと届く放送にします。それが、たぶん……ラジオの、いちばん大事な仕事だから」
+kaho「[moved, cheerful]栞ちゃん、かっこいい……！」
+shiori:blush「[flustered]か、かっこよくなんて、ないです……っ」
+minato「[gentle, grateful]ありがとう、真壁。……頼む」
+@hide all
+@bgm stop
+@amb stop
+@bg road_night fade
+@amb night_insects
+二人と別れて、まっすぐ岬に向かった。
+もう、日は沈みきっていた。
+@amb waves
+@bg lighthouse_night slow
+@bgm akari_theme
+@show akari smile center ghost
+akari「[soft, warm]……おかえり、みーくん」
+その姿を見て、息をのんだ。
+灯は、昨日よりも、はっきりと薄くなっていた。
+背中の向こうの、灯台の白い壁が、透けて見える。
+akari:normal「[calm, gentle]ねえ、みーくん。今日、わたしに会いに行ってくれたんでしょ」
+minato「[startled, hushed]……なんで」
+akari:sad「[soft, wistful]分かるよ。今日はね、お昼でも、ちょっとだけ目が覚めてたの。誰かが、手を握ってくれた」
+akari「[quiet, trembling]かほちゃんの泣き声も、聞こえた気がする。……ひまわりの、においも」
+akari:sad「[hollow, gentle]全部、思い出したよ。十年前のこと」
+灯は、手すりの向こうの、暗い海を見た。
+akari「[quiet, matter-of-fact]わたし、あそこの岩場から落ちたんだね。灯台を光らせようとして、源三さんの鍵を借りに行く途中で」
+akari:cry「[small, sad laugh]……わたし、もう、ここにしかいないんだね」
+minato「[desperate, firm]そんなことない。お前は本土の病院で、ちゃんと生きてる。手だって、あったかかった」
+akari:sad「[gentle, sad]うん。だから、ここにいるわたしは、あっちのわたしから、はみ出しちゃった心みたいなものなんだと思う」
+akari「[soft, wistful]約束が終わってないから、ここから動けなかったの。……みーくんに、灯台が光るところ、見せてないから」
+灯が、こちらを向いた。
+透けかけた顔で、それでも、まっすぐに笑った。
+akari:smile「[earnest, pleading]ねえ、みーくん。お願いがあるの」
+akari「[determined, soft]約束、まだ守れてないの。灯台を光らせるって。……最後に、光らせたい」
+akari「[quiet, trembling]そうしたら、わたし、たぶん、帰れる気がする」
+最後に。
+その言葉の意味が分からないほど、俺は子どもじゃなかった。
+minato「[choked, determined]……分かった。光らせよう。絶対に」
+@hide all
+@bgm stop
+@bg lighthouse_inside fade
+@amb wind
+灯台の扉の内側から、懐中電灯の光が漏れていた。
+らせん階段の下で、源三さんが、黙ってモップを動かしていた。
+@show genzo serious center
+genzo「[gruff, low]……こんな時間に、なんの用じゃ。坊主」
+minato「[serious, earnest]源三さん。この灯台、もう一回だけ、光らせることはできませんか」
+genzo「[stern, dismissive]何を言うとる。とうに消灯されとる。電気も止められとるわ」
+minato「[firm, quiet]……灯が、そう言ってるんです。約束を、守りたいって」
+モップの音が、止まった。
+@bgm sad
+genzo:sad「[shaken, low]……あんた、今、なんと言うた」
+minato「[gentle, steady]汐見灯です。十年前、源三さんが海から引き上げてくれた子です。あいつ、ずっとここにいるんです。夕方から、夜のあいだだけ」
+源三さんは、長いあいだ何も言わなかった。
+やがて、壁に手をついて、ゆっくりと階段に腰を下ろした。
+genzo「[trembling, gravelly]……あの子を海から上げたんは、わしじゃ」
+genzo「[choked, low]冷たかった。あんなちっこい体が、氷みたいに冷とうなっとった。……わしの鍵を借りに来る途中じゃったと、あとで分かった」
+genzo:sad「[crying, gruff]わしが、あの晩、灯台におったら。わしが、鍵なんぞ持たんで、灯台を開けとったら」
+genzo「[quiet, broken]夕方になるとな、ずっと、あの子がここにおる気がしとった。手すりのとこで、歌うとる声が聞こえるような気がしとった」
+genzo「[sobbing quietly, low]年寄りの、気の迷いじゃと思うとった。……そうか。おったんか。ずっと」
+大きな肩が、小刻みに震えていた。
+俺は、何も言えずに、その隣に立っていた。
+やがて源三さんは、鼻をすすって、立ち上がった。
+genzo:serious「[gruff, determined]……レンズは、外させんかった。灯器も、油をさして、毎日磨いとる」
+genzo「[firm, gravelly]役所には、取り壊しまでに片付けると言うてな。……いつか、こういう日が来る気がしとった」
+genzo「[serious, practical]電気さえあれば、点く。発電機じゃ。それも、でかいのが要る」
+minato「[hopeful, quick]発電機……」
+はやせ食堂の裏に、停電のときのための大きな発電機があったのを、思い出した。
+genzo:normal「[gruff, slightly warm]明日の夜じゃな。盆の、送りの晩じゃ。……あの子が帰るには、ちょうどええ」
+genzo「[firm, gentle]手伝え、湊」
+初めて、名前で呼ばれた。
+minato「[determined]……はい」
+@hide all
+@bgm stop
+@amb stop
+
+# ------------------------------------------------------------
+# 7日目
+# ------------------------------------------------------------
+*a_day7
+@bg black fade
+@chapter 八月十六日（日）
+@bg living_day fade
+@amb wind
+@se radio_static
+@voicefx radio mob_f
+mob_f@ラジオ「[composed, professional newsreading tone]……台風十号は、進路を北寄りに変え、今夜遅くに瀬戸内海に最も近づく見込みです」
+@voicefx off
+朝のラジオは、十年前と同じことを言っていた。
+窓の外では、まだ空は青いのに、雲だけが早送りみたいに流れていく。
+@show haru serious center
+haru「[worried, grave]……十年前と、同じ空じゃ」
+minato「[firm, gentle]ばあちゃん。今夜、灯台を光らせる。灯と、約束したんだ」
+haru:sad「[quiet, trembling]……湊」
+ばあちゃんは、しばらく俺の顔を見ていた。
+それから、仏壇の引き出しから、一本の古いカセットテープを取り出した。
+haru:normal「[gentle, solemn]透さん……灯ちゃんのお父さんがね、昔、うちに置いていったもんじゃ。あんたらが小さいころ、よう、これで歌うとった」
+手書きのラベルに、かすれた字で「灯台の歌」。
+haru:smile「[tearful, warm]持っていきんさい。……ばあちゃんも、あとで、灯籠持って岬へ行くけえ」
+@hide all
+@bgm daily
+@bg diner_day fade
+@show kaho normal center
+kaho「[energetic, determined]発電機？　あるある！　お父さんに言うたら、軽トラで運んじゃる言うとった！」
+kaho:smile「[cheerful, confident]燃料も満タンにしとく。岬の坂、あたしが押してでも上げるけえね」
+minato「[grateful, light]頼もしいな」
+kaho:normal「[serious, quiet]……当たり前じゃろ。今度こそ、あたしも一緒に行くんよ。灯台まで」
+kaho:smile「[bright, teary smile]十年ぶりの、約束じゃけえ」
+@hide all
+@bg studio_day fade
+@bgm shiori_theme
+@se cassette
+ばあちゃんのテープを渡すと、栞はそれを両手で受け取って、デッキに入れた。
+@se radio_static
+ざらついたノイズのあとに、ギターの音。
+そして、男の人の、やさしい歌声。
+迷ったら、灯りを見て。わたしは、ここで、照らしてる。
+@show shiori cry center
+shiori「[choked, moved]……見つかった。ほんとうに、あった」
+shiori:smile「[tearful, determined]先輩。これ、今夜、灯台から流します。島じゅうに。本土の病院にも」
+shiori:normal「[nervous, earnest]それと……お昼の番組で、ひとつ、呼びかけをさせてください。わたし、マイクの前なら、ちゃんと言えるので」
+栞はヘッドホンをつけて、マイクのスイッチを上げた。
+@se radio_jingle
+shiori「[calm, clear, broadcasting]こんにちは。凪島FMの、真壁栞です。今日は、島の皆さんに、お願いがあってマイクの前に座っています」
+shiori「[earnest, steady]今夜、取り壊される旧・凪島灯台に、十年ぶりに灯りがともります」
+shiori「[warm, heartfelt]十年前の今夜、灯台を光らせると約束して、まだその約束を守れずにいる女の子がいます。……その子が、ちゃんと帰ってこられるように」
+shiori「[sincere, resolute]灯籠を持って、岬に来てください。灯籠流しのあとで構いません。ひとりでも多く、灯りを持って」
+shiori「[gentle, steady]以上、凪島FMから、お願いでした」
+@se radio_static
+マイクを切ったとたん、栞は机に突っ伏した。
+shiori:blush「[breathless, embarrassed]……こ、こんなに私的なこと、電波に乗せてしまいました……」
+minato「[soft chuckle][warm]最高の放送だった」
+@hide all
+@bgm stop
+@bg lighthouse_day fade
+@amb wind
+昼過ぎ。灯台の下に、軽トラックが止まった。
+夏帆のお父さんと夏帆が荷台から下ろした発電機を、源三さんと俺で、灯台の中へ運び込む。
+@bg lamp_room fade
+らせん階段を、何十段も上った先。
+灯室の真ん中に、巨大なガラスのレンズが鎮座していた。
+@show genzo serious center
+genzo「[gruff, focused]ここの配線を、発電機につなぐ。坊主……湊。そっちを持て」
+minato「[effortful]……はい！」
+油と、潮と、古い金属のにおい。
+源三さんの節くれだった手は、少しの迷いもなく動いた。
+genzo:normal「[gravelly, quiet]……昔はな、毎晩ここで灯を守っとった。霧の晩は、寝ずにな」
+genzo「[low, fond]灯台いうのはな、帰ってくる船のためにあるんじゃ。帰る場所が、ここにあるぞ、と知らせるためにな」
+genzo:smile「[soft, gruff]今夜は、あの子を帰す番じゃ」
+@hide all
+@bg shrine_festival fade
+@amb crowd
+@bgm festival
+夕方。
+空は、嵐の前の、不気味なほど赤い色に染まっていた。
+神社から浜へ、灯籠を手にした人たちの列が続いていく。
+@show kaho smile left
+@show shiori smile right
+kaho「[cheerful, a little teary]灯籠、三つ作ってきたよ。あたしと、みーくんと……あかりの分」
+shiori「[gentle, quiet]わたしも、一つ。……会ったことはないけど、その人に、届くように」
+@hide all
+@amb waves
+@bgm stop
+@cg cg_toro slow
+@bgm emotional
+浜から、灯籠が海へ流されていく。
+ひとつ、またひとつ。
+橙色の小さな灯りが、暗くなりはじめた海に、川みたいな列をつくっていく。
+夏帆が流した灯籠には、太いマジックで「おかえり」とだけ書いてあった。
+@bg beach_evening fade
+@bgm storm
+@amb storm
+風が、急に強くなった。
+沖の空に、黒い雲の壁が迫ってくる。
+@show kaho normal center
+kaho「[urgent, firm]みーくん、行って！　発電機はお父さんが回してくれる。あたしらも、すぐ灯籠持って岬に行くけえ！」
+minato「[determined]ああ！」
+@hide all
+@se running
+@bg cape_storm fade
+@se thunder
+@effect shake
+岬への坂道は、もう雨が横殴りに吹きつけていた。
+十年前の、あの夜と同じだ。
+七歳の灯は、こんな中を、ひとりで走ったのだ。
+俺に、灯台の光を見せるために。
+@bg lighthouse_inside fade
+@se footsteps
+らせん階段を駆け上がる。
+一段ごとに、心臓が鳴った。
+@bg lamp_room fade
+@bgm stop
+@amb wind
+灯室の扉を開けると、巨大なレンズの前に、灯が立っていた。
+@show akari smile center ghost
+akari「[soft, warm]……来てくれた」
+もう、ほとんど向こう側が透けて見えるほどだった。
+それでも灯は、いつもどおりに、いたずらっぽく笑った。
+akari:normal「[playful, gentle]ここに入ったの、十年ぶり。ううん、十年と、ちょっとかな」
+minato「[breathless, gentle]……待たせて、ごめん」
+akari:smile「[soft giggle][teasing]ほんとだよ。待ちくたびれちゃった」
+akari:normal「[soft, nostalgic]ねえ、覚えてる？　みーくんが島を出る前の日の、夕方のこと」
+minato「[quiet, hesitant]……少しだけ。ちょっとずつ、思い出してきた」
+@bgm memory
+@se heartbeat
+kid_akari「[earnest, childlike]じゃあ、約束。明日の朝、船から灯台を見てて」
+kid_akari「[proud, childlike]わたしが光らせてあげる。灯台が光ったら、それはわたしだからね」
+kid_minato「[sniffling, childlike]……ほんとに？」
+kid_akari「[cheerful, childlike]ほんと！　はい、指きり！」
+@bgm stop
+小さな小指の感触。夕焼けの色。
+十年前の朝、俺はフェリーの上で、この灯台をずっと見ていた。
+光らない灯台を。もう光るはずのなかった灯台を。
+akari:sad「[apologetic, soft]あの朝、光らせてあげられなくて、ごめんね」
+minato「[choked, gentle]……謝るなよ。謝るのは俺のほうだ。全部、忘れてて、ごめん」
+akari:smile「[gentle, teasing]じゃあ、おあいこ。……今夜で、ちゃらにしよ」
+下のほうから、源三さんの声が響いた。
+genzo「[shouting, gruff]湊！　回すぞ！　ええか！」
+minato「[shouting back]お願いします！」
+@se generator
+低い唸りが、塔全体を震わせた。
+足元から、振動が這い上がってくる。
+akari「[nervous, breathy]……みーくん。手、握ってて」
+冷たい手を、しっかりと握った。
+もう、ほとんど感触がない。それでも、握った。
+@se lamp_on
+@effect flash
+@cg cg_beam white
+@bgm emotional
+光が、生まれた。
+十年間、眠っていた灯台が、目を覚ました。
+巨大なレンズが、ゆっくりと回りはじめる。
+真っ白な光の帯が、嵐の海をまっすぐに切り裂いていく。
+その光の先で、本土の町明かりが、かすかに見えた。
+岬の坂道に、無数の灯りが揺れていた。
+灯籠を手にした島の人たちだ。ばあちゃんがいる。夏帆がいる。夏帆のお父さんがいる。
+雨の中、みんなが、灯台を見上げていた。
+@se radio_static
+@voicefx radio shiori
+shiori「[clear, moved, broadcasting]……凪島のみなさん。見えますか。旧・凪島灯台に、十年ぶりの灯りがともりました」
+shiori「[tearful, steady]本土の病院で眠っている、灯さんへ。そして、この島に帰ってくる、すべての人へ。お送りします」
+shiori「[gentle, heartfelt]汐見透さんの、『灯台の歌』」
+@voicefx off
+携帯ラジオから、ギターの音が流れ出した。
+@bg lamp_room fade
+@show akari cry center ghost
+akari「[tearful, joyful]……見えた？　みーくん」
+akari:smile「[crying, laughing]ちゃんと、光ったよ。わたし、約束、守れたよ」
+minato「[choked, gentle]……ああ。見えた。ちゃんと、見えたよ」
+minato「[tearful, warm]十年分、遅刻だけどな」
+akari:laugh「[laughing through tears]あはは。それは、みーくんのせい」
+灯台が光ったら、それはわたしだからね。
+十年前の小さな約束が、嵐の夜に、やっと届いた。
+ラジオの歌が、サビにさしかかる。
+灯が、小さく息を吸った。
+akari:smile「[soft, singing, tearful]迷ったら、灯りを見て。[brief pause]わたしは、ここで、照らしてる」
+俺も、気づけば一緒に歌っていた。
+歌詞なんて覚えていないはずなのに、口が勝手に動いた。
+minato「[soft, singing, choked]夜が長くても、波が高くても……」
+akari「[singing, tender]きみが帰る、その日まで」
+二人の声が、光の回る灯室に響いた。
+@bgm stop
+@se sparkle
+そのとき、握っていた灯の指先が、光の粒になって、ほどけはじめた。
+@show akari sad center ghost
+akari「[calm, gentle]……あ。時間、みたい」
+akari「[soft, resolved]みーくん、手、離して」
+minato「[desperate, choked]……嫌だ」
+akari:smile「[tender, pleading]わたし、帰らなきゃ。あっちで、お母さんが待ってる。かほちゃんも、待ってる」
+akari:cry「[tearful, gentle]……それにね。帰らなきゃ、みーくんに、ちゃんと『ただいま』って言えないよ」
+灯の手が、ほとんど光に溶けている。
+離せば、この子は消えてしまう。
+離さなければ——。
+@choice
+- 手を離す（送り出す） => a_true
+- 離さない。ここにいてくれ => a_bad
+
+# ------------------------------------------------------------
+# バッドエンド
+# ------------------------------------------------------------
+*a_bad
+@bgm sad
+minato「[desperate, crying]離さない。……やっと会えたんだ。もう、どこにも行くな」
+minato「[pleading, breaking]ここにいてくれ。灯」
+灯は、困ったように眉を下げた。
+それから、ひどくやさしく、ほほえんだ。
+akari「[soft, sad, gentle]……みーくんは、ずるいなあ」
+akari:smile「[tender, quiet]そんなこと言われたら、帰れないよ」
+光の粒が、灯の指先に戻っていく。
+透けていた輪郭が、少しだけ、濃くなった。
+@se generator
+@bgm stop
+発電機の唸りが、咳きこむように途切れた。
+回っていたレンズが止まり、光の帯が、ふっと消えた。
+@cg cg_bad slow
+@amb storm
+@bgm night
+灯台は、また、ただの白い影に戻った。
+岬に並んでいた灯籠の灯りが、雨にひとつ、またひとつと消えていく。
+嵐の夜は、いつまでも明けなかった。
+@bg lighthouse_night fade
+@amb waves
+次の朝、ばあちゃんの家の電話が、長いこと鳴っていた。
+本土の病院からだったと思う。
+俺は、受話器を取らなかった。
+取らなければ、何も終わらない気がした。
+それからの毎晩、俺は灯台に通った。
+@bg road_day fade
+@amb cicadas
+@show kaho sad center
+kaho「[worried, quiet]みーくん。……病院、行かんの？　澄子さん、何回も電話くれとるって」
+minato「[flat, distant]……行かない。灯は、灯台にいるから」
+kaho:cry「[pleading, tearful]何言うとるん……。あかりは、あっちで、ひとりで頑張っとるんよ」
+kaho「[desperate, choked]みーくんまで、あかりを置いていかんでよ……！」
+夏帆の声は、ちゃんと耳に届いていた。
+届いていたのに、俺の足は、毎日夕方になると、岬のほうへ向かった。
+@hide all
+@show haru sad center
+haru「[soft, sorrowful]湊。……あんた、どこを見とるんね」
+haru「[quiet, aching]そっちには、もう、誰もおらんのよ」
+ばあちゃんの言葉にも、俺は答えなかった。
+@hide all
+@bg lighthouse_night fade
+@amb waves
+@show akari smile center ghost
+akari「[soft, gentle]……おかえり、みーくん」
+灯は、いつも手すりの前で待っていた。
+もう、夕方にはいない。夜にしか、いない。
+灯台は、二度と光らなかった。
+八月三十一日を過ぎても、取り壊しの重機は来なかった。来たのかもしれないけれど、俺には見えなかった。
+akari:sad「[dreamy, quiet]ねえ、みーくん」
+akari「[soft, hollow]……夜が、ずっと続くね」
+冷たい手を握ったまま、俺は、明けない海を見ていた。
+迷ったら、灯りを見て。
+でも、この灯台は、もう誰も照らさない。
+@hide all
+@bgm stop
+@amb stop
+@bg black slow
+@wait 2
+@ending akari_bad
+
+# ------------------------------------------------------------
+# トゥルーエンド
+# ------------------------------------------------------------
+*a_true
+@bgm emotional
+指の力を、ゆっくりと、ゆるめた。
+離したくない。
+本当は、ずっとこのまま、握っていたい。
+でも、十年前、この子は嵐の中を走った。俺のために。
+だったら今度は、俺が、この子を帰す番だ。
+minato「[choked, tender]……行ってこい、灯」
+minato「[tearful, firm]おかえりって、言わせてくれ。……向こうで、ちゃんと目を覚まして」
+akari「[crying, smiling]……うん」
+@cg cg_akari_fade slow
+@se sparkle
+灯の体が、光の粒になって、ほどけていく。
+泣きながら、それでも、笑っていた。
+十年前、写真の中で俺の手を握っていた、あの笑顔だった。
+akari「[tearful, warm]ねえ、みーくん。わたしね、ずっと、ここで待ってたけど」
+akari「[soft, joyful]今度は、わたしが帰る番なんだね」
+akari「[whispering, tender]かほちゃんに、ありがとうって言っといて。……栞ちゃんにも。いい放送だったって」
+akari「[gentle, breathy]源三さんには……ごめんなさいと、ありがとう。おばあちゃんにも」
+minato「[crying, nodding]……全部、伝える」
+光の粒が、レンズの光の帯に吸いこまれていく。
+嵐の海の上を、まっすぐに。
+本土のほうへ。
+akari「[soft, radiant]……行ってきます、みーくん」
+minato「[choked, whispering]……行ってらっしゃい」
+最後のひと粒が、光の帯の先に消えた。
+俺の手のひらには、何も残っていなかった。
+ただ、ほんの一瞬だけ、あたたかかった気がした。
+@bgm stop
+@bg lamp_room slow
+@amb wind
+回り続けるレンズの光の中で、俺はひとりで、声をあげて泣いた。
+十年分、泣いた。
+@bg black slow
+@amb stop
+@wait 1.5
+
+# --- 翌朝 ---
+*a_morning
+@bg room_day fade
+@amb cicadas
+@bgm morning
+目を覚ますと、窓の外は、嘘みたいに晴れていた。
+台風は、夜のうちに進路を変えて、島をそれていったらしい。
+@se phone
+居間で、電話が鳴っている。
+@bg living_day fade
+@show haru normal center
+受話器を取ったばあちゃんの手が、震えていた。
+haru:sad「[trembling, tearful]……湊。湊、ちょっと、出んさい」
+haru「[choked, joyful]澄子さんから」
+受話器を受け取る。
+耳に当てた瞬間、向こうから、泣き声まじりの声が聞こえた。
+@voicefx phone sumiko
+sumiko「[crying, overjoyed]湊くん……？　あのね、あのね」
+sumiko「[sobbing, joyful]灯が……灯が、目を開けたの。今朝、夜明けに」
+sumiko「[tearful, laughing]先生も、奇跡だって。……それでね、あの子、最初に、なんて言ったと思う？」
+sumiko「[soft, crying]『灯台、光ったよね』って。……そう言ったのよ」
+@voicefx off
+何も言えなかった。
+受話器を握ったまま、俺は、畳の上に座りこんだ。
+ばあちゃんが、背中をさすってくれていた。
+@hide all
+@bgm stop
+@bg black slow
+@wait 1.5
+
+# ------------------------------------------------------------
+# エピローグ：1年後
+# ------------------------------------------------------------
+*a_epilogue
+@chapter 一年後　八月
+@bg ferry_deck fade
+@amb wind
+@bgm daily
+一年後の夏。
+俺はまた、フェリーの甲板に立っていた。
+今年は、誰かに「預けられた」わけじゃない。自分で、切符を買った。
+両親は、結局、別々に暮らすことになった。
+それでも二人とも、「島に行くなら、ハルさんによろしく」と言った。それで、少し救われた。
+岬の上に、白い灯台が見える。
+旧・凪島灯台は、取り壊されなかった。
+島の人たちの署名と、凪島FMの呼びかけと、あの夜の光を見た誰かの投書が、役所を動かしたらしい。
+今は「記念灯台」として、盆の夜にだけ、灯をともすことになっている。
+@se ferry_horn
+@bg port_day fade
+@amb waves
+@show kaho laugh left
+kaho「[cheerful, energetic]みーくーん！　おかえりー！」
+港で、日焼けした夏帆が、ぶんぶん手を振っていた。
+夏帆はこの春から、東京の大学で泳いでいる。夏休みで、先に帰省していたのだ。
+kaho:smile「[playful, proud]聞いて聞いて。昨日、灯台岩まで泳いできたんよ。もう、ぜーんぜん怖くないけえ」
+@show shiori smile right
+shiori「[gentle, warm]七瀬先輩、おかえりなさい。……今夜の夜凪ラジオ、ゲストで出てくださいね」
+栞の凪島FMは、ネットラジオとして続いている。島の外にも、聞いている人がたくさんいる。
+本土の病院のベッドの上で聞いていた、ひとりの女の子も、その一人だ。
+kaho:normal「[gentle, meaningful]……ほら、行っといで。待っとるよ、岬で」
+shiori:smile「[soft, encouraging]夕方になったら、って言ってました」
+@hide all
+@bgm stop
+@bg road_evening fade
+@amb cicadas
+海沿いの道を、ひとりで歩いた。
+一年前、同じ道を、何も知らずに歩いた。
+今は、全部知っている。全部、覚えている。
+@show genzo smile center
+genzo「[gruff, warm]おう、湊。帰ったか」
+源三さんは、油の缶を提げていた。記念灯台になってからも、灯台守を続けているのだ。
+genzo「[gravelly, fond]今夜は、盆の灯をともす日じゃ。……あの子も、もう来とるぞ」
+genzo:normal「[gruff, teasing]はよう行け。年寄りの前で、にやけた顔をするな」
+minato「[light laugh, embarrassed]……してませんよ」
+@hide all
+@amb waves
+@bg lighthouse_dusk slow
+@bgm akari_theme
+夕暮れの岬。
+白い灯台の下に、ひとりの女の子が立っていた。
+@cg cg_true_end slow
+長い髪が、海風に揺れていた。
+細い腕で、杖をついていた。
+リハビリは、まだ続いているらしい。この島に来るのも、ずいぶん頑張ったのだと、澄子さんから聞いていた。
+足音に気づいて、女の子が振り返った。
+@se wind_chime
+akari「[curious, soft]……あ」
+akari「[hesitant, gentle]あの……七瀬、湊くん、だよね。お母さんから、聞いてる」
+澄子さんの話では、灯は、眠っていたあいだのことを、ほとんど覚えていないらしい。
+灯台の手すりで交わした会話も、冷たい手も、あの夜の歌も。
+それでいい、と思った。
+覚えていなくても、帰ってきてくれたなら、それで。
+灯は、しばらく、不思議そうに俺の顔を見ていた。
+それから、少しだけ首をかしげて、笑った。
+akari「[dreamy, uncertain]ねえ……変なこと、言っていい？」
+akari「[soft, wondering]わたしたち、どこかで会ったよね。……この夏じゃない、夏に」
+akari「[gentle, tender]夕焼けの、この場所で。誰かと、ずっと手をつないでた気がするの」
+@bgm emotional
+胸の奥が、熱くなった。
+十年と、一年。
+ようやく、言える。
+minato「[choked, warm]……おかえり、灯」
+灯は、目を丸くした。
+それから、くしゃっと顔をゆがめて、泣き笑いの顔になった。
+あの写真と、同じ顔で。
+akari「[tearful, joyful]……ただいま、みーくん」
+差し出された手を、そっと握った。
+あたたかかった。
+@bg lighthouse_dusk fade
+@bgm stop
+夕日が、海に沈んでいく。
+俺たちの後ろで、灯台が、ゆっくりと灯をともした。
+帰ってくる船のために。
+帰ってきた、俺たちのために。
+灯台が光ったら、それはわたしだからね。
+あの夏の約束は、今も、ここで光っている。
+@amb stop
+@bg white slow
+@wait 1
+@credits
+@ending true

@@ -1,0 +1,672 @@
+# ============================================================
+# 『夏灯』 栞ルート（20_shiori.txt）
+# 入口：*shiori_route（4日目・選択肢③のあと）
+# ============================================================
+
+*shiori_route
+@chapter 八月十四日（金）
+@bg room_day fade
+@bgm morning
+@amb cicadas
+蝉の声で目が覚めた。
+島に来て五日目。目覚ましより先に蝉が鳴く生活にも、少しだけ慣れてきた。
+昨夜、寝る前に考えていたのは、ラジオから聞こえてきた、あの落ち着いた声のことだった。
+マイクの前の真壁は、まるで別人みたいに、言葉が澄んでいる。
+haru「[warm, calling out]湊ー、起きとるかね。お客さんじゃよー」
+minato「[sleepy, groggy]……客？　こんな朝早くに？」
+@se door_slide
+@bg living_day fade
+@show haru smile right
+@show shiori normal left
+居間のちゃぶ台の前に、真壁栞が正座していた。
+背筋がまっすぐすぎて、なんだか面接を受けに来た人みたいだ。
+shiori:surprised「[startled, nervous]あっ……お、おはようございます、七瀬先輩」
+minato「[surprised, casual]おはよう。どうしたんだ、こんな時間に」
+shiori:blush「[flustered, hesitant]あ、あの、その……えっと……」
+haru「[gently teasing]栞ちゃん、もう三十分も前から来て、待っとってくれたんよ。起こしてええよって言うたんじゃけどねえ」
+shiori:blush「[embarrassed, quiet]お、起こすのは、申し訳なかったので……」
+三十分。正座で。蝉の声を聞きながら。
+俺が寝ぼけた顔で頭をかいているあいだ、真壁は膝の上で手をぎゅっと握って、何度か口を開きかけては閉じた。
+shiori:normal「[nervous, determined]……七瀬先輩に、お願いが、あって来ました」
+minato「[gentle]うん。聞くよ」
+shiori「[hesitant, earnest]と、特別番組の……閉局の日の、最後の放送の準備を、手伝ってもらえませんか」
+shiori「[quiet, apologetic]一人だと、どうしても、手が足りなくて。……あと、その」
+言葉がそこで途切れた。真壁はうつむいて、耳まで赤くなっている。
+haru「[warm, amused]湊。女の子にここまで言わせて、断る理由はなかろう？」
+minato「[light chuckle][casual]断るつもりなんか、最初からないって」
+minato「[warm]いいよ。どうせ暇だし。俺にできることなら」
+shiori:smile「[relieved, soft]……！　あ、ありがとうございます」
+その笑顔は、ほんの一瞬だった。けれど、ちゃんと見えた。
+haru「[cheerful]ほいじゃ、朝ごはん食べてから行きんさい。栞ちゃんも食べていくじゃろ？」
+shiori:surprised「[flustered]え、あ、いえ、わたしは、その」
+haru:smile「[warm, insistent]遠慮はいらんよ。夏帆ちゃんとこのお漬物もあるけえね」
+結局、真壁は小さく「いただきます」と言って、俺の向かいで、ご飯をきちんと三口ずつ噛んで食べた。
+
+*s_d5_road
+@bg road_day fade
+@bgm daily
+@amb cicadas
+海沿いの道を、二人で歩く。
+真壁は半歩うしろをついてくる。話しかけようとして振り向くと、目が合う前に視線が海へ逃げていく。
+minato「[casual]特番って、八月十六日の夜だったよな。灯籠流しの日」
+@show shiori normal center
+shiori「[quiet, polite]は、はい。凪島FMの、最後の日です」
+minato「[curious]どんな番組にするんだ？」
+shiori「[hesitant]えっと、それは……スタジオに着いたら、ちゃんと、説明します」
+shiori:blush「[embarrassed, quiet]……歩きながらだと、うまく、話せないので」
+minato「[gentle, amused]マイクがないと、ってこと？」
+shiori:surprised「[startled, flustered]っ……ば、ばれてますか」
+minato「[light chuckle]そりゃ、一昨日のあれを見たらな」
+初めてスタジオを訪ねた日、挨拶すら噛み噛みだった真壁が、マイクの前に座った途端、すらすらと話し出したのを覚えている。
+shiori:sad「[melancholic, quiet]変、ですよね。自分でも、よく分からないんです」
+shiori「[soft, contemplative]マイクの向こうには、誰の顔も見えないから。……だから、平気なのかもしれません」
+minato「[gentle]変じゃないだろ。そういう人、けっこういると思うけど」
+shiori:normal「[quiet, surprised]……そう、でしょうか」
+真壁は少しだけ顔を上げて、また前を向いた。
+さっきより、半歩ぶん、距離が近くなった気がした。
+
+*s_d5_studio
+@bg studio_day fade
+@bgm shiori_theme
+@amb stop
+@se door_slide
+凪島FMのスタジオは、港の近くの古い二階建ての、二階にある。
+防音材の貼られた狭い部屋に、ミキサーと、マイクと、壁一面のレコード棚。窓の外には、背の高いアンテナが見える。
+@show shiori normal center
+shiori「[calm, polite]どうぞ、座ってください。……まず、これを見てほしいんです」
+真壁は机の引き出しから、輪ゴムでまとめた紙の束を取り出した。
+@se paper
+@cg cg_shiori_letters fade
+机の上に、はがきが五枚、きれいに並べられる。
+どれも同じ、青いインクの、美しい大人の文字だった。
+『夜凪ラジオさま　いつも楽しく聴いております。灯台の歌を、お願いします。　灯』
+五枚とも、文面はほとんど同じ。リクエストは、全部「灯台の歌」。
+shiori「[calm, explanatory]今年の春から、毎週一枚ずつ届いています。消印は、本土の町です」
+shiori「[thoughtful]差出人の住所は、どこにも書いてありません。お名前も『灯』さん、だけ」
+minato「[curious]灯台の歌、か。……一昨日の放送でも言ってたな。見つけられてない、って」
+shiori「[sad, apologetic]はい。父のレコードも、島の図書館も探しました。でも、そんな曲は、どこにも登録されていないんです」
+古いカセットの箱の中に、手書きのラベルだけが残っていたのを思い出す。
+「灯台の歌／汐見」。中身は、空っぽのテープだった。
+shiori「[earnest, determined]だから、最後の放送で、どうしてもこの曲を流したいんです」
+shiori「[soft, sincere]毎週、聴いてくれていた人がいる。……その人に、ちゃんとお返事がしたくて」
+はがきを撫でる真壁の指先は、とても大事なものに触れるときの手つきをしていた。
+@bg studio_day fade
+@show shiori normal center
+minato「[curious]で、特番の中身は？」
+shiori:smile「[slightly excited, earnest]はい。……特番は、灯台から、生放送します」
+minato「[surprised]灯台から？　あの岬の？」
+shiori「[eager, explanatory]父が残した、持ち運びのできる送信機があるんです。古いですけど、ちゃんと動きます」
+shiori「[soft, contemplative]凪島FMも、灯台も、この夏でなくなります。だったら、最後は一緒に、って」
+shiori「[determined]灯台の下から、島じゅうに声を届けたいんです。……灯台の、代わりに」
+minato「[impressed]……いいな、それ」
+素直にそう思った。光らなくなった灯台の下から、声を灯りの代わりに飛ばす。
+minato「[curious]でも、灯台って勝手に入っていいのか？」
+shiori:sad「[deflated, quiet]……そこが、問題なんです」
+shiori「[hesitant]灯台の鍵は、志賀源三さんが持っています。最後の灯台守の方で……」
+minato「[wry]ああ……あの、無口で頑固そうなじいさんか」
+shiori:surprised「[startled]ご、ご存じなんですか」
+minato「[casual]一昨日、ちょっとだけ話した。話したっていうか、ほぼ一方的に睨まれた」
+shiori:sad「[nervous, quiet]わたし、三回お願いに行って、三回とも、何も言えずに帰ってきました」
+三回。あの源三さんの前で、真壁が言葉に詰まって立ち尽くす光景が、ありありと浮かんだ。
+minato「[gentle, determined]じゃあ、四回目は俺も行くよ。明日、一緒に頼みに行こう」
+shiori:smile「[relieved, soft]……はい。お願いします」
+
+*s_d5_practice
+@bgm shiori_theme
+それから夕方まで、番組の段取りを二人で詰めた。
+島の人へのインタビュー、灯台の思い出を集めるコーナー、最後に流す曲の順番。
+shiori「[focused, explanatory]オープニングで灯台の紹介をして、次にインタビューを三本。そのあと、皆さんからのお便りです」
+minato「[curious]インタビューは誰に頼むんだ？」
+shiori「[hesitant]商店街の方たちには、もう録らせていただきました。あとは……七瀬先輩のおばあさまと、できれば、源三さんにも」
+minato「[confident]ばあちゃんなら、二つ返事だよ。たぶん、聞いてないことまで話してくれる」
+shiori:smile「[soft, amused]ふふ。それは、助かります」
+台本の余白に、真壁が小さな字で書き込みを増やしていく。
+几帳面な字だった。「ここで間をとる」「ここは笑ってもいい」「ここで、ありがとうを言う」。
+minato「[curious]……ありがとうを言う、まで台本に書くのか」
+shiori:blush「[embarrassed, quiet]書いておかないと、言いそびれてしまうので……」
+minato「[gentle]言いそびれたこと、あるのか」
+shiori:sad「[wistful, quiet]……はい。いちばん言いたかった人に、言いそびれました」
+それが誰のことなのか、聞かなくても分かった気がした。真壁はペンを置いて、壁のレコード棚を見上げた。
+shiori「[calm]少し、声の確認をしてもいいですか。テストです」
+真壁がヘッドホンをつけて、マイクの前に座る。
+スイッチが入る小さな音がして、その瞬間、空気が変わった。
+@se radio_static
+shiori「[calm, warm, radio host tone]こんばんは。夜凪ラジオ、パーソナリティの真壁栞です。今夜も、凪島の夜の片隅から、お届けしています」
+shiori「[gentle, radio host tone]……今日は、スタジオにもう一人、頼もしい方が来てくれています。ね、七瀬先輩」
+minato「[startled]えっ、俺？　あ、ど、どうも」
+shiori:laugh「[breathy chuckle][playful]ふふ。……先輩、噛みましたね」
+minato「[embarrassed, defensive]いきなり振るからだろ」
+ヘッドホンを外すと、真壁はまた、いつもの真壁に戻った。
+shiori:blush「[flustered, quiet]す、すみません、調子に乗りました……」
+minato「[amused, warm]いや、いいよ。……マイクの前の真壁、楽しそうだな」
+shiori:blush「[bashful, soft]……はい。ここにいるときだけは、ちゃんと、わたしでいられる気がするんです」
+窓の外で、アンテナの先が夕陽を受けて、赤く光っていた。
+
+*s_d5_night
+@bg engawa_night fade
+@bgm night
+@amb night_insects
+@se wind_chime
+夜。縁側で、ばあちゃんの古いラジオをつける。
+@se radio_jingle
+@wait 1.0
+@voicefx radio shiori
+shiori「[calm, warm, radio host tone]こんばんは。夜凪ラジオの時間です。今夜もお付き合いください」
+shiori「[gentle, radio host tone]今日は、特別番組の準備を、ある方に手伝っていただきました。おかげで、一人で考えていたときより、ずっと楽しい番組になりそうです」
+shiori「[soft, sincere]……ありがとうございました。この場を借りて、お礼を言わせてください」
+@voicefx off
+俺の名前は出なかった。でも、誰に向けた言葉なのかは、すぐに分かった。
+minato「[soft, amused]……面と向かって言えばいいのに」
+@show haru smile center
+haru「[warm, knowing]ええ声じゃねえ、栞ちゃんは。あの子のお父さんも、ええ声じゃった」
+minato「[curious]真壁のお父さんのこと、知ってるのか」
+haru「[nostalgic, gentle]島に越してきて、局を始めて、二年ほどで亡うなりんさった。……あの子は、お父さんの声をなくさんように、ずっと一人でしゃべっとるんよ」
+蚊取り線香の煙が、ゆっくり夜に溶けていく。
+ラジオの向こうで、真壁が次の曲を紹介していた。
+
+@chapter 八月十五日（土）
+*s_d6_lighthouse
+@bg lighthouse_day fade
+@bgm daily
+@amb wind
+翌朝。岬の灯台の前で、真壁と待ち合わせた。
+真壁は紙を一枚、両手で握りしめていた。頼みごとの台詞を、全部書いてきたらしい。
+@show shiori normal left
+shiori「[nervous, quiet]き、今日こそは……ちゃんと、言います」
+minato「[gentle]無理そうなら、俺が言うから」
+shiori「[determined, trembling]い、いえ。わたしの番組なので。わたしが、言います」
+灯台の扉の前で、源三さんがほうきを動かしていた。
+@show genzo normal right
+genzo「[gruff, low]……また来たんか」
+shiori:surprised「[startled]っ」
+genzo「[gruff, dismissive]なんべん来ても同じじゃ。灯台は見世物じゃない」
+shiori「[nervous, stammering]あ、あの、わたし……特別番組を、ここから……その……」
+紙を持つ手が震えている。書いてきた言葉が、喉の奥で全部止まっている。
+shiori:sad「[choked, quiet]……っ、すみ、ません……」
+源三さんは黙ってほうきを動かし続ける。
+俺は一歩前に出かけて、やめた。
+代わりに、真壁の背中に、そっと手を当てた。
+minato「[soft, encouraging]……ゆっくりでいいって」
+shiori「[soft inhalation][trembling, earnest]……源三さん」
+shiori「[earnest, determined]凪島FMは、八月の終わりで、なくなります。灯台も、なくなります」
+shiori「[earnest, emotional]だから、最後の夜だけ、灯台の下から、放送させてください。……灯台の灯りの代わりに、島じゅうに、声を届けたいんです」
+言えた。紙は、ほとんど見ていなかった。
+源三さんのほうきが、止まる。
+genzo:serious「[gruff, stern]……代わり、か」
+genzo「[gruff, low, bitter]この灯台は、もう十年、光っとらん。誰も見上げやせん。いまさら何を届けるんじゃ」
+minato「[firm, earnest]光ってなくても、源三さんは毎日ここを掃除してるじゃないですか」
+genzo:serious「[gruff]……」
+minato「[earnest]誰も見上げないなら、そんなことしないでしょう。まだ、この灯台に、役目があると思ってるから」
+minato「[sincere]最後の夜くらい、もう一回、役目をやらせてやってもいいんじゃないですか。……真壁の声で」
+長い沈黙。風が、灯台の白い壁をなでていく。
+genzo:normal「[heavy sigh][gruff, softer]……灯台はな、帰ってくる船のためにあるんじゃ」
+genzo「[gruff, quiet]今の島に、帰ってくるもんがどれだけおるか、知らんが」
+genzo「[gruff, resigned, warm]……ええじゃろ。灯台に、最後にもういっぺん、役目をやってくれ」
+shiori:surprised「[gasp][surprised, breathless]……！　ほ、本当ですか」
+genzo:smile「[gruff, grudging]二言はない。ただし、機材はおまえらで運べ。手すりに傷ひとつ付けたら承知せんぞ」
+shiori:smile「[delighted, tearful]はい……はいっ！　ありがとうございます！」
+真壁が深々と頭を下げる。下げすぎて、危うく紙を風に飛ばされかけた。
+genzo:normal「[gruff, thoughtful]……灯台の歌、じゃったか。おまえがラジオで探しとるのは」
+shiori:surprised「[surprised]え……聴いて、くださってたんですか」
+genzo「[gruff, embarrassed]年寄りは夜が長いんじゃ。……ちょっと待っとれ」
+そう言うと、源三さんは岬の下の自分の家へ、ゆっくりと歩いていった。
+@hide genzo
+しばらくして戻ってきた源三さんの手には、色あせたカセットテープが一本、握られていた。
+@show genzo serious right
+genzo「[gruff, quiet, nostalgic]汐見の透が、昔ここで録ったもんじゃ。……灯台の歌。あいつが作った歌よ」
+shiori:surprised「[stunned, breathless]……汐見、さん」
+genzo:sad「[gruff, melancholic]あいつはもうおらん。娘も……島を出た。持っとっても、聴くもんがおらんかった」
+genzo「[gruff, soft]おまえのラジオで、流してやれ」
+真壁は両手でテープを受け取った。宝物を預かるみたいに、胸に抱いて。
+汐見。その名前を聞いた瞬間、なぜか耳の奥で、波の音が大きくなった気がした。
+@se heartbeat
+（……なんだ、今の）
+
+*s_d6_tape
+@bg studio_day fade
+@bgm stop
+@amb stop
+スタジオに戻ると、真壁はすぐに古いカセットデッキを引っぱり出した。
+@show shiori normal center
+shiori「[nervous, hushed]……かけます」
+@se cassette
+@wait 1.5
+@se radio_static
+ノイズの向こうから、ギターの音が聞こえてきた。
+少しかすれた男の人の声が、ゆっくり、やさしく歌いはじめる。
+@bgm memory
+迷ったら、灯りを見て。わたしは、ここで、照らしてる。
+夜が長くても、波が高くても、きみが帰る、その日まで。
+曲の終わりぎわ、テープの奥で、小さな女の子の声がした。
+――おとうさん、もういっかい！
+@se heartbeat
+胸の奥を、誰かに強くつかまれたような気がした。
+知らないはずの歌なのに。知らないはずの声なのに。
+shiori:surprised「[concerned, soft]……先輩？　大丈夫ですか」
+minato「[dazed, quiet]え？」
+shiori:sad「[gently concerned]あの……泣いて、ます」
+頬に触れると、指が濡れていた。
+minato「[confused, embarrassed]……あれ。なんでだろ。いい歌すぎて、かな」
+shiori:normal「[soft, sincere]……はい。とても、いい歌です」
+真壁は何も聞かずに、テープを巻き戻した。
+shiori:smile「[determined, warm]これで、灯さんに、お返事ができます」
+
+*s_d6_diner
+@bg diner_day fade
+@bgm kaho_theme
+@amb cicadas
+昼。インタビューの前に腹ごしらえをしようと、はやせ食堂ののれんをくぐった。
+@show kaho smile right
+kaho「[cheerful, energetic]いらっしゃーい！　……って、みーくん？　それに、栞ちゃんまで」
+@show shiori normal left
+shiori「[polite, nervous]こ、こんにちは、夏帆先輩」
+kaho:surprised「[playful, curious]なになに、二人で来たん？　珍しい組み合わせじゃね」
+minato「[casual]特番の準備を手伝ってるんだよ。腹減ったから、日替わり二つ」
+kaho:smile「[teasing, playful]ふーん。……みーくん、栞ちゃんのこと、ちゃんと守っちゃりよ？」
+minato「[confused]守るって、何から」
+kaho:laugh「[laughing]あはは、それは自分で考えんさい！」
+夏帆は笑いながら厨房へ戻っていった。嵐みたいなやつだ。
+shiori:blush「[flustered, quiet]……夏帆先輩、いつもあんな感じで」
+minato「[amused]昔からだよ。たぶん」
+日替わり定食は、アジフライだった。揚げたてで、驚くほどうまい。
+食べ終わるころ、夏帆が麦茶のおかわりを持ってきた。
+kaho:normal「[curious, casual]で、特番って何やるん？」
+shiori:smile「[soft, slightly proud]灯台の下から、生放送をします。源三さんに、許可をいただけて」
+kaho:surprised「[surprised]えっ、あの源三さんが？　すごいじゃん、栞ちゃん！」
+shiori「[shy, happy]七瀬先輩が、一緒に頼んでくださったので。……それと、灯台の歌も、見つかったんです」
+shiori「[eager]汐見透さんという方の、録音のテープで」
+麦茶のピッチャーを持つ夏帆の手が、ぴたりと止まった。
+kaho:sad「[quiet, startled]……汐見、さんの」
+minato「[curious]夏帆、知ってるのか？」
+kaho:smile「[forced cheerful, hesitant]え？　あ、ううん。島の人なら、だいたい名前くらいは知っとるよ。……昔の話じゃけん」
+夏帆はすぐにいつもの笑顔に戻った。けれど、その笑顔は、少しだけ固かった。
+kaho:normal「[soft, sincere]……栞ちゃん。その歌、いい放送にしてあげてね」
+shiori:normal「[surprised, earnest]は、はい。もちろんです」
+kaho:smile「[cheerful]よし！　じゃあ今日は、アジフライ一枚おまけしといたげる！」
+minato「[confused]もう食べ終わったんだけど」
+kaho:laugh「[playful, laughing]じゃあ、包んどくけん。ばあちゃんと食べんさい！」
+店を出るとき、振り返ると、夏帆は厨房の奥で、ぼんやりと窓の外の海を見ていた。
+
+*s_d6_haru
+@bg living_day fade
+@bgm daily
+@amb cicadas
+午後は、ばあちゃんへのインタビューだった。
+特番の「灯台の思い出」コーナーで流すための録音だ。
+@show haru smile right
+@show shiori normal left
+shiori「[calm, gentle, radio host tone]それでは、七瀬ハルさん。凪島灯台の、一番の思い出を聞かせてください」
+録音機のマイクを向けた途端、真壁の声はまたなめらかになる。
+haru「[nostalgic, warm]そうじゃねえ。うちのおじいさんは漁師でね。嵐の晩は、いっつも灯台の灯りを探して帰ってきよった」
+haru「[gentle, fond]帰ってきたら、決まって言うんよ。『あの灯りが見えたら、もう家じゃ』って」
+shiori「[soft, attentive]……帰り道の、目印だったんですね」
+haru「[warm]そうよ。島の人にとってはね、灯台は、おかえりって言うてくれるもんなんよ」
+haru:sad「[wistful, quiet]……光らんようになって、十年。寂しいもんじゃね」
+ばあちゃんが一瞬、遠くを見るような目をした。
+haru:normal「[gentle, curious]栞ちゃん。その、灯台の歌いうんは、見つかったんかね」
+shiori:smile「[happy, soft]はい。源三さんが、汐見さんの録音を貸してくださって」
+haru:sad「[surprised, quiet]……そう。透さんの」
+ばあちゃんは湯のみを置いて、しばらく黙った。
+haru:smile「[gentle, warm]……ええね。きっと、聴きたい人に、届くよ」
+その声が少しだけ震えていたことに、俺は気づかないふりをした。
+
+*s_d6_roof
+@bg station_roof_night fade
+@bgm night
+@amb night_insects
+夜。特番の準備がひと段落して、真壁に誘われてラジオ局の屋上へ上がった。
+錆びた鉄のはしごを上ると、目の前に、空いっぱいの星が広がった。
+@cg cg_shiori_roof fade
+shiori「[soft, dreamy]……ここ、父のお気に入りの場所だったんです」
+shiori「[gentle, nostalgic]アンテナの下で星を見ながら、『電波も星の光も、遠くまで届くものは、みんな同じだ』って」
+アンテナの赤いランプが、ゆっくり点滅している。
+minato「[soft]いい親父さんだったんだな」
+shiori「[wistful, quiet]はい。……声が、すごく好きでした」
+しばらく、二人とも黙って星を見ていた。
+@bg station_roof_night fade
+@show shiori sad center
+shiori「[hesitant, quiet]……先輩。凪島FMがなくなったら、わたし、母と本土に戻ることになっています」
+minato「[surprised, quiet]……そう、なのか」
+shiori「[melancholic]母は、もともと島の暮らしに反対でした。父がいたから、来ただけで」
+shiori:cry「[choked, trembling]父が作った局を、守れませんでした。……わたしの声じゃ、足りなかった」
+minato「[gentle, firm]足りなかったなんてこと、ないだろ。毎週はがきをくれる人だっている」
+shiori「[sad, quiet]……一人、ですよ」
+minato「[earnest]一人いれば十分じゃないか。俺だって聴いてる」
+minato「[warm]ばあちゃんも聴いてる。源三さんも聴いてた。……二人、三人、もっといる」
+真壁が顔を上げた。星明かりで、濡れた目が光っていた。
+shiori:sad「[hesitant, vulnerable]……わたし、マイクの前でしか、ちゃんと話せないんです」
+shiori「[trembling, earnest]ほんとうに言いたいことほど、顔を見ると、全部どこかへ行ってしまって」
+shiori:blush「[shy, barely audible]……先輩の前でも、です」
+最後の言葉は、夜風にさらわれそうなほど小さかった。
+けれど、ちゃんと聞こえた。
+真壁は今、マイクも、紙もなしで、自分の声で話している。
+明日の夜。真壁は灯台の下から、島じゅうに声を届ける。
+その隣に、俺はどこにいるべきなんだろう。
+@choice
+- 明日は、一緒にマイクの前に座るよ => s_d6_good | shiori+=1
+- 栞の番組だから、俺は裏方に徹する => s_normal
+
+# ------------------------------------------------------------
+# グッドルート
+# ------------------------------------------------------------
+*s_d6_good
+minato「[gentle, determined]明日は、俺も一緒にマイクの前に座るよ」
+shiori:surprised「[startled, breathless]え……」
+minato「[warm, earnest]一人で全部しゃべらなくていい。言葉に詰まったら、俺がつなぐ。……そのかわり、言いたいことは、ちゃんと言え」
+minato「[soft, teasing]マイクの前なら、言えるんだろ？」
+shiori:cry「[tearful, laughing through speech]……先輩、ずるいです」
+shiori:smile「[soft inhalation][warm, tearful]はい。……一緒に、いてください」
+真壁は涙をぬぐって、星空に向かって、小さく笑った。
+minato「[soft]それと……もう、栞って呼んでいいか。真壁って、なんか他人行儀で」
+shiori:blush「[flustered, high-pitched]っ……！　ど、どうぞ……！」
+アンテナのランプが、また一つ、赤く瞬いた。
+
+@chapter 八月十六日（日）
+*s_d7_morning
+@bg studio_day fade
+@bgm shiori_theme
+@amb cicadas
+朝。最後のリハーサルのために、スタジオへ行った。
+@show shiori normal center
+minato「[casual, slightly awkward]おはよう、し……栞」
+shiori:blush「[flustered, startled]お、おはようございます……み、湊先輩」
+二人とも、そこで固まった。
+昨夜決めたばかりの呼び方は、口に出してみると、思っていたより何倍も照れくさい。
+minato「[embarrassed, light laugh]……なんか、慣れないな」
+shiori:blush「[bashful, quiet]……はい。心臓に、悪いです」
+minato「[teasing]マイクの前だと、言えるんじゃないか？」
+shiori:angry「[pouting, flustered]そ、そういう意地悪を言う人は、今日の放送で、噛むところを全部流します」
+minato「[startled]それは困る」
+shiori:laugh「[breathy giggle][playful]ふふっ。……冗談です」
+笑った栞の顔は、ここへ初めて来た日より、ずっと柔らかかった。
+台本を最初から最後まで読み合わせる。灯台の紹介。インタビュー。お便り。灯台の歌。
+最後のページだけ、栞は台本を伏せたまま、読まなかった。
+minato「[curious]最後のところは？」
+shiori:normal「[soft, determined]……ここは、本番で、言います」
+shiori「[quiet, earnest]台本には、書いていないので」
+台本の最後のページは、白紙だった。
+真壁栞が、生まれて初めて書かなかった、ありがとうの先の言葉。
+その意味を、俺はまだ知らなかった。
+
+*s_d7_setup
+@bg lighthouse_dusk fade
+@bgm daily
+@amb wind
+灯籠流しの日。夕方。
+俺と栞は、ばあちゃんに借りたリヤカーで、送信機とミキサーと、山ほどのケーブルを岬まで運んだ。
+@show shiori smile left
+shiori「[cheerful, slightly breathless]ありがとうございます……っ、これで、最後です」
+minato「[tired, joking]灯台守のじいさん、本当に手伝う気ゼロだったな」
+@show genzo normal right
+genzo「[gruff]聞こえとるぞ、坊主」
+minato「[startled]うわっ」
+genzo「[gruff, grudging]……延長コードはこっちのほうが長い。それと、灯台の中の配電盤は使えん。発電機の音が入らんように、風下に置け」
+shiori:surprised「[surprised, delighted]……！　ありがとうございます」
+口では文句を言いながら、源三さんは誰よりも細かく、機材の置き場所を指図してくれた。
+genzo:smile「[gruff, quiet]……ええ放送をせえよ」
+@hide genzo
+夕陽が海に沈みかけている。島のあちこちから、太鼓の音が聞こえてきた。
+
+*s_d7_toro
+@bg shrine_festival fade
+@bgm festival
+@amb crowd
+放送の前に、二人で灯籠を流しに行った。
+港へ続く道は、浴衣の人たちと、提灯の明かりでいっぱいだった。
+@show shiori normal center
+shiori「[curious, soft]先輩は、灯籠に、何て書きました？」
+minato「[casual]秘密。栞は？」
+shiori:blush「[shy, teasing]……じゃあ、わたしも、秘密です」
+@cg cg_toro slow
+@amb waves
+暗い海に、無数の灯籠が浮かんでいた。
+ひとつひとつの小さな光が、ゆっくりと沖へ、沖へと流れていく。
+shiori「[hushed, dreamy]……きれい」
+shiori「[soft, contemplative]亡くなった人が、灯りを目印に、帰ってきて。また、灯りに送られて、帰っていく」
+shiori「[gentle]灯台と、同じですね」
+栞の灯籠が、俺の灯籠と並んで、波間に揺れていた。
+その向こう、岬の先に、光らない灯台が黒く立っている。
+今夜、あそこから、栞の声が灯る。
+
+*s_d7_broadcast
+@bg lighthouse_night fade
+@bgm stop
+@amb wind
+夜。灯台の下に組んだ、小さな仮設のスタジオ。
+発電機の低い音と、波の音。ヘッドホンをつけた栞の横顔を、ランタンの光が照らしている。
+@show shiori normal center
+shiori「[nervous, hushed]……あと、一分です」
+minato「[gentle]大丈夫か」
+shiori「[soft inhalation][trembling]……手、震えてます」
+差し出された手を、そっと握った。冷たかった。
+minato「[warm, quiet]隣にいる。言葉に詰まったら、俺がつなぐ」
+shiori:smile「[soft, determined]……はい」
+栞がフェーダーを上げる。
+@se radio_jingle
+@cg cg_shiori_broadcast fade
+@bgm shiori_theme
+shiori「[calm, warm, radio host tone]こんばんは。凪島FM、夜凪ラジオ。パーソナリティの真壁栞です」
+shiori「[gentle, radio host tone]今夜は、凪島FMの最後の放送を、凪島灯台の下からお届けしています」
+shiori「[soft, radio host tone]そして今夜は、スタジオ……いえ、灯台の下に、もう一人」
+minato「[slightly nervous, friendly]……どうも。七瀬湊です。この夏だけ島に来てる、臨時のアシスタントです」
+shiori「[playful, radio host tone][breathy chuckle]今日は、噛みませんでしたね」
+minato「[light laugh]練習したからな」
+島じゅうのラジオに、今の会話が流れている。そう思うと妙にくすぐったかった。
+ばあちゃんのインタビュー。商店街のおばちゃんたちの、灯台の思い出。源三さんの、ぶっきらぼうな一言。
+録音を流すあいだ、栞は手元の原稿を見ずに、ずっと海のほうを見ていた。
+shiori「[calm, warm, radio host tone]今年の春から、毎週お便りをくださっている方がいます。『灯』さんです」
+shiori「[sincere, radio host tone]リクエストは、いつも同じ曲でした。わたしはずっと、その曲を見つけられませんでした」
+shiori「[emotional, radio host tone]でも、今夜は、お届けできます。……この島で生まれた歌です」
+shiori「[soft, radio host tone]汐見透さんの作詞、作曲。『灯台の歌』」
+@se cassette
+@bgm stop
+@wait 1.0
+@bgm memory
+ギターの音が、夜の岬に流れていく。
+迷ったら、灯りを見て。わたしは、ここで、照らしてる。
+灯籠の光が揺れる海の上を、歌がわたっていく。
+曲が終わったとき、栞のそばの電話が、小さく鳴った。
+@se phone
+shiori:surprised「[startled, hushed]……電話？」
+特番のために用意した、リクエスト用の番号だった。
+栞が目で俺に問いかける。俺はうなずいた。
+shiori「[calm, gentle, radio host tone]……はい、夜凪ラジオです。お電話、ありがとうございます」
+@voicefx phone sumiko
+sumiko「[soft, trembling, emotional]……もしもし。あの……いつも、はがきを出していた者です」
+sumiko「[tearful, quiet]灯、と書いて、出していました」
+栞が息をのむ。俺も、手のひらに汗がにじむのを感じた。
+shiori「[gentle, moved, radio host tone]……灯さん。聴いて、くださいましたか」
+sumiko「[choked, grateful]はい。……ありがとう。本当に、ありがとうございます」
+sumiko「[soft inhalation][tearful, earnest]灯というのは、娘の名前なんです。娘が、小さいころ、いつもこの歌を歌っていて」
+sumiko「[quiet, sorrowful]娘は……もう十年、眠ったままなんです。病院のベッドで」
+@se heartbeat
+shiori:sad「[soft, shocked]……っ」
+sumiko「[tearful, hopeful]でも、凪島FMの放送を聴かせていると……ほんの少しだけ、反応するんです。それで、この歌を、どうしても聴かせたくて」
+sumiko「[soft, crying]今も、聴いていました。娘の、手が……少しだけ、動いたんです」
+汐見。眠ったままの娘。灯。
+頭の中で、いくつもの言葉がぶつかり合って、なのに何ひとつつながらない。
+ただ、胸の奥が、焼けるように痛かった。
+shiori「[gentle, tearful, radio host tone]……灯さん。娘さんにも、聞こえていますか」
+sumiko「[quiet, hopeful]……ええ。きっと」
+shiori「[soft, warm, radio host tone]じゃあ……娘さんに。この島は、今も、ここにあります」
+shiori「[tearful, earnest, radio host tone]灯台も、海も、灯籠の灯りも。……だから、いつでも、帰ってきてください。待っています」
+sumiko「[crying softly]……ありがとう。……ありがとう」
+@voicefx off
+電話が切れたあとも、しばらく、波の音だけが電波に乗っていた。
+栞は目元をぬぐって、小さく息を吸った。
+shiori「[soft inhalation][calm, warm, radio host tone]……凪島FM、最後の放送も、残りわずかになりました」
+shiori「[gentle, radio host tone]最後に、もうひとつだけ。……個人的なお話を、させてください」
+栞がちらりと俺を見た。そして、マイクに向き直った。
+@bgm emotional
+shiori「[soft, sincere, radio host tone]わたしは、人と顔を合わせて話すのが、苦手です。ほんとうに言いたいことほど、言えなくなってしまいます」
+shiori「[gentle, radio host tone]だから、ずっと、このマイクに頼ってきました。顔が見えなければ、平気だったから」
+shiori「[tender, radio host tone]この夏、そんなわたしの隣に、座ってくれた人がいました」
+shiori「[soft, trembling, radio host tone]言葉に詰まったら、つないでくれるって。言いたいことは、ちゃんと言えって」
+shiori「[earnest, emotional, radio host tone]……この放送を聞いている、たった一人のあなたへ」
+shiori「[tender, tearful, radio host tone]好きです。……あなたのことが、好きです」
+隣にいるのに、電波に乗った声が、耳の奥からも聞こえてくる気がした。
+shiori「[warm, radio host tone]……それでは、凪島FM。これにて、すべての放送を終了します。今まで、本当にありがとうございました」
+@se radio_static
+@bgm stop
+フェーダーが、ゆっくり下がる。
+赤い「ON AIR」のランプが、消えた。
+
+*s_d7_confess
+@bg lighthouse_night fade
+@amb waves
+@show shiori blush center
+ヘッドホンを外した栞は、真っ赤な顔で、うつむいていた。
+shiori:blush「[flustered, quiet]……あ、あの、あれは、その」
+minato「[soft, amused]放送事故だな」
+shiori:cry「[high-pitched, flustered]ほ、放送事故じゃないです……！」
+minato「[gentle laugh][warm]分かってるよ」
+栞はぎゅっと目をつぶって、それから、ゆっくり顔を上げた。
+今度は、マイクはない。紙もない。ヘッドホンもない。
+shiori:normal「[soft inhalation][trembling, earnest]……七瀬先輩」
+shiori「[nervous, sincere]さっきのは、マイクの前のわたしです。だから、もう一回、言います」
+shiori「[trembling, determined]わたしの、声で」
+星の下で、栞の唇が震えている。逃げずに、まっすぐ俺を見ている。
+shiori:blush「[tender, tearful]……好き、です。湊先輩」
+たった一言。電波に乗った言葉より、ずっと小さくて、ずっと強い声だった。
+minato「[soft, tender]……ちゃんと、届いた」
+minato「[warm, sincere]俺も、栞の声が好きだ。マイクの前の声も、今の声も」
+shiori:cry「[laughing through tears]……っ、はい……っ」
+栞の手を握る。今度は、温かかった。
+@se fireworks
+遠く、港のほうで、花火が上がった。
+
+*s_d7_akari
+@bg lighthouse_night fade
+@bgm akari_theme
+@amb wind
+機材を片づけているとき、ふと、灯台を見上げた。
+手すりの上に、白い影があった。
+@show akari smile center ghost
+akari「[soft, gentle]……いい歌だったね、みーくん」
+minato「[surprised, hushed]灯……」
+灯は、いつもより淡く、月明かりに透けていた。
+akari「[warm, wistful]あの歌、ずっと聴きたかったんだ。……なんでか分からないけど、すごく、なつかしくて」
+akari:sad「[soft, melancholic]なんだかね、遠くで、誰かに呼ばれてる気がするの。帰っておいで、って」
+minato「[confused, urgent]灯、おまえは……」
+言いかけた言葉の続きが、出てこない。何を聞けばいいのかすら分からない。
+akari:smile「[gentle, tender]ありがとう。……しおりちゃんにも、言っといてね」
+@se sparkle
+灯の輪郭が、光の粒になってほどけていく。
+akari「[soft, fading]……ばいばい、みーくん」
+@hide akari
+minato「[breathless]……っ、灯！」
+手すりの上には、もう誰もいなかった。
+光らない灯台の上を、海風だけが吹き抜けていく。
+shiori「[gently concerned, calling out]先輩……？　どうかしましたか？」
+minato「[quiet, dazed]……いや。なんでもない」
+胸の奥に、名前のない痛みだけが残っていた。
+大事な何かを、俺はまだ、思い出せずにいる。
+
+*s_epilogue_good
+@bg black fade
+@bgm stop
+@amb stop
+@wait 1.0
+@chapter 十月
+@bg studio_day fade
+@bgm shiori_theme
+秋。東京の自分の部屋で、俺はパソコンの前に座り、ヘッドホンをつけていた。
+画面の向こうには、凪島FMのスタジオ。
+あの夜の放送のあと、島じゅうから「やめないでほしい」という声が届いた。
+島の人たちの寄付と、源三さんの、意外なほど達筆な嘆願書。
+凪島FMは電波の放送をやめて、インターネットのラジオとして続くことになった。
+栞は母親を説得して、島に残った。
+@cg cg_shiori_end fade
+shiori「[cheerful, warm]湊先輩、聞こえますか？　音、大丈夫ですか？」
+minato「[warm]ばっちり。そっちは？」
+shiori「[happy, soft]はい。……先輩の声、ちゃんと届いてます」
+画面の中で、栞がヘッドホンを首にかけて、照れくさそうに笑う。
+週に一度、俺は東京から、この番組にゲストとして出ている。
+両親のことは、まだ片付いていない。でも、ちゃんと話をするようになった。言いたいことを、言うようになった。
+それを教えてくれたのは、マイクの前でしか話せなかった、一人の女の子だ。
+shiori「[playful]そろそろ本番です。今日は、噛まないでくださいね」
+minato「[light laugh]そっちこそ」
+赤いランプが灯る。
+shiori「[calm, warm, radio host tone]こんばんは。凪島FM、夜凪ラジオ。今夜も、凪島の夜の片隅から、お届けします」
+shiori「[gentle, radio host tone]……迷ったら、灯りを見て。今夜も、どうか、あなたに届きますように」
+@ending shiori_good
+
+# ------------------------------------------------------------
+# ノーマルルート
+# ------------------------------------------------------------
+*s_normal
+minato「[gentle]栞の番組だから。俺は、裏方に徹するよ」
+minato「[warm, encouraging]機材運びでも、ケーブルさばきでも、なんでもやる。……主役は真壁だ」
+shiori:normal「[soft, surprised]……そう、ですね」
+shiori:smile「[quiet, polite]……はい。ありがとうございます、先輩」
+真壁は笑った。でも、その笑顔は、昨日スタジオで見たものより、少しだけ遠かった。
+屋上の風が、彼女の言いかけた言葉を、どこかへ運んでいった気がした。
+
+@chapter 八月十六日（日）
+*s_normal_d7
+@bg lighthouse_night fade
+@bgm night
+@amb waves
+灯籠流しの夜。
+俺は機材を運び、ケーブルをつなぎ、発電機を回した。
+放送が始まると、灯台から少し離れた岩の上に座って、小さなラジオで、真壁の声を聞いた。
+@se radio_jingle
+@voicefx radio shiori
+shiori「[calm, warm, radio host tone]こんばんは。凪島FM、夜凪ラジオ。パーソナリティの真壁栞です」
+shiori「[gentle, radio host tone]今夜は、凪島灯台の下から、最後の放送をお届けします」
+真壁は一人で、最後まで、見事にしゃべりきった。
+『灯台の歌』が流れ、灯さんから電話がかかってきた。
+眠り続けている娘のために、ずっとリクエストを送っていた母親。
+真壁は涙声で、それでも、最後までやさしく話していた。
+@cg cg_toro fade
+海の上を、灯籠の光が流れていく。
+shiori「[soft, radio host tone]……今夜も、聴いてくださって、ありがとうございました」
+shiori「[quiet, wistful, radio host tone]……最後に、ひとこと、だけ」
+ラジオの向こうで、真壁が小さく息を吸うのが聞こえた。
+shiori「[hesitant, soft, radio host tone]……いえ。やっぱり、なんでもありません」
+shiori「[gentle, radio host tone]凪島FM。これにて、すべての放送を終了します」
+@voicefx off
+@se radio_static
+ノイズだけが、ラジオから流れ続けた。
+言いかけた言葉が何だったのか、俺は聞かなかった。
+
+@chapter 八月三十日（日）
+*s_normal_port
+@bg port_day fade
+@bgm sad
+@amb waves
+八月の終わり。凪島FMは閉局した。
+俺は東京へ帰る日。真壁も、来週には本土へ引っ越すと聞いた。
+@show shiori normal center
+shiori「[polite, quiet]七瀬先輩。……これ、よかったら」
+差し出されたのは、一本のカセットテープだった。ラベルには、丁寧な字で「夜凪ラジオ　最終回」。
+shiori:smile「[soft, polite]最後の放送の、録音です。……先輩がいなかったら、できませんでした」
+minato「[warm]俺は裏方だっただけだよ。すごかったのは真壁だ」
+shiori:sad「[quiet, wistful]……そう、ですね」
+@se ferry_horn
+汽笛が鳴った。
+shiori:smile「[soft, polite]お元気で、先輩」
+minato「[gentle]ああ。真壁も」
+真壁は最後まで、きちんと頭を下げて、手を振っていた。
+その手が、何かをつかみ損ねたように、少しだけ宙で止まったのが見えた。
+
+*s_normal_train
+@bg train_window fade
+@bgm memory
+@amb stop
+本土の駅から乗った電車の窓の外で、夕暮れの景色が流れていく。
+借りてきた古いウォークマンに、カセットを入れた。
+@se cassette
+真壁の声。灯台の歌。灯さんとの電話。見事な放送だった。
+最後の挨拶のあと、ノイズが続いて、テープが終わる――と思ったとき。
+@se radio_static
+@voicefx radio shiori
+shiori「[whispering, tearful, barely audible]……先輩。ありがとうございました」
+shiori「[soft, trembling, whispering]……ほんとうは、ずっと、一緒に、しゃべりたかったです」
+@voicefx off
+放送では流れなかった、録音の最後の最後。
+マイクを切る直前の、真壁の小さな声だった。
+窓に映った自分の顔が、ひどく情けなく見えた。
+あの夜、俺は、どこに座るべきだったんだろう。
+電車は、海から遠ざかっていく。
+@ending shiori_normal

@@ -1,0 +1,803 @@
+# 夏帆ルート（8月14日〜8月16日、エピローグ）
+# 入口：*kaho_route（共通ルート *branch から）
+
+*kaho_route
+@bgm stop
+@amb stop
+@chapter 八月十四日（金）
+@bg room_day fade
+@amb cicadas
+@bgm morning
+朝の六時。蝉はもう、とっくに仕事を始めていた。
+天井の木目をぼんやり眺めながら、俺は昨日の夜のことを考えていた。
+夏帆の声。いつもより少しだけ、元気がなかった気がする。
+@se knock
+@wait 0.5
+@se knock
+kaho「[cheerful, energetic]みーくーん！　起きとるー？」
+……起きてるかどうか確認する前に、玄関の引き戸を開ける音がした。島に「防犯」という概念はないらしい。
+@se door_slide
+@bg living_day fade
+@show haru smile right
+haru「[warm, amused]あらあら、夏帆ちゃん。こんな朝早うから、どしたんね」
+@show kaho smile left
+kaho「[cheerful, polite]おはようございます、ハルさん！　ちょっと湊、借りてってもいいですか？」
+haru:smile「[warm, teasing]どうぞどうぞ。返さんでもええけえね」
+minato「[groggy, annoyed]……ばあちゃん、孫を貸し出すな」
+kaho:laugh「[laughing]あはは、寝ぐせすごっ。ほら、顔洗って。水着、持っとる？」
+minato「[confused]水着？」
+@hide haru
+@show kaho normal center
+夏帆は急に、目をそらした。手に持ったタオルの端を、指でくるくる巻いている。
+kaho「[hesitant, quiet]……遠泳の練習、付き合ってほしいんよ」
+kaho:sad「[nervous, soft]あたし、海……まだ、ちょっと怖いけえ」
+一昨日、浜辺で波打ち際から一歩も入らなかった夏帆の背中を思い出した。
+「見とるだけ」と笑っていた、あの横顔も。
+minato「[calm]……水着は、ない。海パンなら、ばあちゃんが買ってきたやつがある」
+kaho:surprised「[surprised]え、それ、いいってこと？」
+minato「[matter-of-fact]断る理由もないだろ」
+kaho:laugh「[cheerful, relieved]やった！　じゃあ五分で準備して。五分ね！」
+minato「[annoyed]十分くれ」
+kaho:smile「[playful, teasing]七分！」
+……値切り方が、完全に食堂の娘だった。
+
+*k_d5_beach
+@bg beach_day fade
+@amb waves
+@bgm daily
+朝の浜は、まだ誰もいなかった。
+夏の朝の海は、昼間より少し青くて、少し冷たそうに見える。
+沖には黒い岩がぽつんと浮かんでいる。灯台岩。その向こうの岬に、白い灯台が立っていた。
+@show kaho normal center
+kaho「[matter-of-fact]浜から、あの岩までが一キロ。遠泳大会は、あそこまで泳いで、ボートで戻ってくるんよ」
+minato「[surprised]一キロ……結構あるな」
+kaho:smile「[confident, playful]プールなら、あたし十五分ちょいで泳げるよ。県大会で三位じゃけん」
+minato「[impressed]すごいじゃん」
+kaho:normal「[quiet]……プールなら、ね」
+夏帆はラッシュガードの袖を引っ張って、海の方を向いた。
+足首まで、水に入る。ふくらはぎ。膝。
+そこまでは、なんでもないように見えた。
+kaho「[calm, determined]よし。行くよ」
+@se splash
+@hide kaho
+夏帆が水を蹴って、泳ぎ出す。
+きれいなクロールだった。腕がしなって、水面をほとんど乱さずに進んでいく。
+県大会三位は伊達じゃない。俺は浅いところで立ったまま、それを見ていた。
+……二十メートル。三十メートル。
+足がつかなくなるあたりで、夏帆の腕が、ふっと止まった。
+@bgm stop
+@se heartbeat
+minato「[startled, calling out]夏帆？」
+返事がない。夏帆は立ち泳ぎのまま、その場で固まっている。
+顔だけが水面から出ていて、肩が、小刻みに上下していた。
+@se running
+@se splash
+考えるより先に、体が動いていた。
+水が重い。冷たい。思っていたより、ずっと深い。
+minato「[breathless, urgent]夏帆！　こっち、掴まれ！」
+@show kaho cry center
+kaho「[gasping, frightened]……っ、は、……みーくん……」
+夏帆の手が、俺の腕に食い込んだ。爪が痛いくらいに。
+minato「[firm, reassuring]大丈夫だ。ゆっくり戻るぞ。俺、ここなら足つくから」
+……嘘だった。ぎりぎりつま先が届くかどうか。
+でも、夏帆の手の震えに比べたら、そんなことはどうでもよかった。
+@bgm sad
+@bg beach_day fade
+@show kaho sad center
+波打ち際に座りこんだ夏帆は、しばらく何も言わなかった。
+濡れた前髪から、ぽたぽたと水が落ちる。
+kaho「[shaky, embarrassed]……ごめん。かっこ悪いとこ、見せた」
+minato「[gentle]別に、かっこ悪くない」
+kaho「[bitter laugh, quiet]かっこ悪いよ。県大会三位が、浜から三十メートルで溺れかけとるんじゃけん」
+kaho「[sad, wistful]足のつかんとこに行くとね、下が、真っ暗に見えるんよ。プールの底は青いのに、海の底は……真っ暗で」
+kaho「[soft inhalation][quiet]吸い込まれそうになる」
+夏帆は膝を抱えて、灯台岩の方を見ていた。
+もっと正確に言うと、その向こうの、岬の灯台を。
+minato「[careful]……いつから、そうなんだ？」
+kaho:normal「[evasive, light]んー、ずっと昔から。……それより！」
+夏帆は勢いよく立ち上がって、砂を払った。
+kaho:smile「[forced cheerful]明日も練習、付き合ってね。逃げたら、店のまかない一生抜きじゃけん」
+minato「[dry]一生って、俺、夏しかいないんだけど」
+kaho:laugh「[laughing]じゃあ、夏のあいだ一生！」
+笑っていた。いつもの夏帆の顔で。
+でも、その笑顔は、さっきの「ずっと昔から」に蓋をするための笑顔に見えた。
+
+*k_d5_diner
+@bg diner_day fade
+@amb cicadas
+@bgm kaho_theme
+昼。はやせ食堂は、今日も戦場だった。
+漁から戻ったおじさんたち、帰省中の家族連れ、なぜか毎日来ている郵便局の人。
+狭い店内に、焼き魚と出汁の匂いが充満している。
+@show kaho smile center
+kaho「[energetic, brisk]みーくん、三番テーブルに日替わり二つ！　あと、お冷！」
+minato「[flustered]三番ってどこだっけ」
+kaho:angry「[exasperated]窓際！　昨日も教えたじゃろ！」
+minato「[defensive]昨日は手伝ってない」
+kaho:laugh「[laughing]あ、そうじゃった。ごめんごめん」
+厨房の奥から、夏帆の親父さんの笑い声がする。
+mob_m@夏帆の父「[gruff, amused]おう、湊くん。夏帆にこき使われとるなあ。時給は、まかないの大盛りで払うけえの」
+minato「[polite]……ありがとうございます」
+mob_m@夏帆の父「[cheerful, careless]しかしなあ、夏帆が東京行ったら、湊くんがうちを継いでくれたらええんじゃがのう」
+@show kaho surprised center
+kaho「[sharp, startled]お父さん！」
+店の空気が、一瞬止まった。
+mob_m@夏帆の父「[awkward, gruff]……あ。まだ、言うとらんかったんか」
+kaho:angry「[annoyed, hurried]ええけん、早よ魚焼いて！　焦げとるよ！」
+@hide kaho
+夏帆は、そそくさと厨房に消えていった。
+東京。……夏帆が？
+@bg diner_day fade
+@show kaho normal center
+昼の波が引いたあと、夏帆はカウンターに突っ伏していた。
+minato「[curious, careful]……東京って？」
+kaho「[muffled, reluctant]……聞こえとった？」
+minato「[dry]あの声量で聞こえないのは無理がある」
+夏帆は顔を上げずに、ぼそぼそと話した。
+kaho:sad「[quiet, matter-of-fact]東京の大学の水泳部から、推薦の話が来とるんよ。秋までに、返事せんといけん」
+minato「[surprised]すごいことじゃないか」
+kaho「[flat]うん。すごいことなんよ」
+kaho「[sad, wistful]でもね、あたしが出てったら、この店、お父さん一人になるじゃろ。お母さん、三年前に体壊して、今は本土の病院通いじゃし」
+kaho「[soft sigh][quiet]……それに、海で泳げん水泳選手って、なんか、嘘ついとるみたいで」
+遠泳大会に出る理由が、少しだけ分かった気がした。
+夏帆は、海に何かを置いてきている。それを取り返さないと、島を出られないんだ。
+minato「[gentle]だから、遠泳なのか」
+kaho:blush「[embarrassed, soft]……みーくんって、昔からそういうとこ、勘がええよね。ずるい」
+minato「[confused]昔から？」
+kaho:smile「[fond, wistful]昔から。かくれんぼで、あたしの隠れとる場所、すぐ見つけよったもん」
+……覚えていない。
+夏帆の中には、俺の知らない「昔の俺」が、ちゃんと住んでいる。
+それが少し嬉しくて、少しだけ、申し訳なかった。
+
+*k_d5_haru
+@bg living_day fade
+@amb cicadas
+@bgm daily
+午後。家に戻ると、ばあちゃんが縁側の近くで、洗濯物をたたんでいた。
+腰が痛いと言うわりに、手だけはやたら速い。
+@show haru normal center
+haru「[warm, curious]おかえり。夏帆ちゃんとこ、忙しかったじゃろう」
+minato「[tired]戦場だった。三番テーブルが窓際ってことだけは覚えた」
+haru:smile「[amused, warm]ふふ。あそこの親父さんは、昔っから声が大きいけえね」
+minato「[hesitant]……ばあちゃん。夏帆、東京の大学から推薦が来てるって」
+haru「[calm, knowing]聞いとるよ。島じゅう知っとる」
+minato「[dry]島に秘密ってないのか」
+haru:normal「[gentle, wise]秘密はあるよ。みんなが知っとって、みんなが黙っとる秘密がね」
+ばあちゃんは、たたみかけたタオルを膝に置いた。
+haru「[gentle, thoughtful]夏帆ちゃんはね、優しすぎるんよ。人のぶんまで、重いもん背負うてしまう」
+haru「[warm, earnest]湊。あんた、あの子のとなりに、おってあげんさい」
+haru「[soft, wistful]……昔みたいに」
+minato「[quiet]昔みたいに、って。俺、昔のこと、ほとんど覚えてないんだよ」
+haru:sad「[soft sigh][gentle, sad]……覚えとらんでも、ええのよ。体のほうが、覚えとることもあるけえ」
+ばあちゃんは、それ以上何も言わずに、またタオルをたたみ始めた。
+風鈴が、ちりんと鳴った。
+@se wind_chime
+みんなが知っていて、みんなが黙っている秘密。
+その言葉が、なぜか、ずっと耳に残った。
+
+*k_d5_night
+@bg road_evening fade
+@amb waves
+@bgm night
+夕方、祖母に頼まれた醤油を買いに出て、帰りに海沿いの道を歩いた。
+岬の灯台が、夕日を受けてオレンジ色に光っていた。
+……灯は、今日もあそこにいるんだろうか。
+足が、少しだけ岬の方へ向きかけた。そのとき、ポケットのスマホが震えた。
+@se phone
+kaho@夏帆（メッセージ）「[cheerful, playful]今夜九時、店に来て。閉店後のまかない、特別メニューあり」
+……特別メニュー。
+食堂の娘にそう言われて、断れる人間がいるだろうか。
+
+@bg diner_night fade
+@amb night_insects
+@bgm kaho_theme
+閉店後のはやせ食堂は、昼間とは別の店みたいに静かだった。
+蛍光灯が半分だけついていて、冷房の音がやけに大きく聞こえる。
+@show kaho smile center
+kaho「[cheerful, proud]じゃじゃーん！　はやせ食堂名物、夏季限定・特盛いちごミルクかき氷！」
+minato「[impressed]……でかいな」
+kaho:laugh「[laughing]二人で一個。スプーン、二本ね」
+@cg cg_kaho_kakigori fade
+夏帆は、昔からこれが好きだったらしい。
+小学校に上がる前から、閉店後のこの店で、こうして食べていたのだと。
+kaho「[happy, nostalgic]昔はね、三人で一個じゃったんよ。みーくんと、あたしと……」
+そこまで言って、夏帆のスプーンが止まった。
+kaho「[hesitant]……もう一人。いっつも、いちごのとこばっかり取る子がおって」
+minato「[curious]もう一人？」
+kaho「[quiet, careful]うん」
+氷が溶けて、器の底にピンク色の水がたまっていく。
+夏帆はしばらく、それをスプーンでかき混ぜていた。
+kaho「[soft inhalation][serious, quiet]……今朝、聞いたじゃろ。いつから海が怖いんかって」
+minato「[gentle]ああ」
+kaho「[sad, halting]十年前のお盆にね、友達と約束したんよ。夜に、二人で岬まで行こうって」
+kaho「[sad, trembling]でも、その夜、台風が来とって。風がすごくて、窓がガタガタいって……あたし、怖くなって、行かんかった」
+kaho「[choked, quiet]布団かぶって、寝たふりしとった。……その子は、一人で行ったんよ」
+@se heartbeat
+minato「[hesitant]……その子、は」
+kaho「[tearful, soft]それきり。……島から、おらんようになった」
+夏帆は、名前を言わなかった。
+言えないのか、言わないのか、俺には分からなかった。
+ただ、頭の奥で何かが軋む音がした。
+嵐の夜。岬。約束。……どこかで聞いたことのある話の気がするのに、指先が届かない。
+minato「[frustrated, quiet]……ごめん。俺、たぶん、その子のこと知ってるはずなのに」
+kaho「[gentle, sad smile]ええんよ。みーくんは、次の朝に島を出たけえ。知らんで当たり前」
+kaho「[soft sigh][wistful]あたしだけが知っとって、あたしだけが、ずっと覚えとる。……それでええんよ」
+@bg diner_night fade
+@show kaho smile center
+kaho「[forced cheerful]あー、しんみりしてもうた！　ほら、溶ける溶ける。いちごのとこ、あげる」
+minato「[soft]……ありがと」
+いちごのシロップは、甘くて、少しだけ酸っぱかった。
+帰り道、岬の灯台は、夜の中で黒い影になっていた。
+光らない灯台。あたりまえのことなのに、なぜか、ひどく寂しく見えた。
+
+*k_d6_practice
+@bgm stop
+@amb stop
+@chapter 八月十五日（土）
+@bg beach_day fade
+@amb waves
+@bgm morning
+次の日も、朝六時に夏帆は迎えに来た。
+今度は七分を守った。俺は成長する人間だ。
+@show kaho normal center
+kaho「[determined, calm]今日は、昨日より五メートル先まで行く。それだけ」
+minato「[calm]五メートルな」
+kaho:smile「[playful]みーくんは、あたしのとなりで浮いとって。ブイの代わり」
+minato「[dry]人間をブイにするな」
+@cg cg_kaho_beach fade
+波打ち際で、夏帆は一度振り返った。
+膝まで海に浸かって、朝日を背中に受けて。濡れた髪が、光ってきれいだった。
+kaho「[soft, earnest]……ちゃんとおってよ。どっか行ったら、怒るけんね」
+minato「[gentle]行かないって」
+@bg beach_day fade
+@se splash
+二人で、ゆっくり沖に向かって泳いだ。
+夏帆は顔を上げたまま、平泳ぎで進んだ。クロールより遅いけれど、そのぶん前が見える。
+昨日、止まった場所。夏帆の呼吸が、浅くなる。
+minato「[calm, reassuring]下、見るな。灯台見てろ」
+kaho「[breathless, strained]……うん。灯台、見とる」
+@se bubbles
+五メートル。夏帆は、止まらなかった。
+十メートル。肩が震えた。でも、止まらなかった。
+@show kaho cry center
+kaho「[breathless, laughing and crying]……行けた。ねえ、行けたよ、みーくん」
+minato「[warm, relieved]ああ。行けたな」
+浜に戻ると、夏帆は砂の上に大の字になって、空に向かって笑った。
+俺もとなりに倒れこんだ。海水が鼻の奥に入って、つんとした。
+@show kaho laugh center
+kaho「[laughing, joyful]あはは！　鼻水出とる！」
+minato「[annoyed, embarrassed]お前もな」
+kaho:smile「[happy, soft]……ありがと」
+その日の練習で、夏帆は二十メートル先まで行けた。
+一キロまでは、まだ遠い。でも、ゼロじゃなかった。
+
+*k_d6_shiori
+@bg road_day fade
+@amb cicadas
+@bgm daily
+帰り道、海沿いの道で、大きなショルダーバッグを提げた女の子とすれ違いかけた。
+栞だった。首にヘッドホン、手にはハンディレコーダー。
+@show shiori surprised right
+shiori「[startled, nervous]あ、……な、七瀬先輩。と、夏帆先輩。お、おはようございます」
+@show kaho smile left
+kaho「[cheerful, affectionate]栞ちゃん！　おはよ。今日も取材？」
+shiori:normal「[shy, quiet]は、はい。閉局の特番で、島の人の声を、集めてて……」
+shiori「[hesitant, polite]あの、夏帆先輩。明日の遠泳のこと、少しだけ、お話を聞いてもいいですか」
+kaho:surprised「[flustered]え、あたし？　いや、あたしなんか、完泳できるかも分からんのに」
+栞はレコーダーのスイッチを入れて、マイクを夏帆に向けた。
+すると、さっきまでの、しどろもどろが嘘みたいに、すっと声が落ち着いた。
+shiori:smile「[calm, professional]凪島遠泳大会、女子では唯一の出場となる早瀬夏帆さんです。意気込みを、ひとことお願いします」
+kaho「[flustered, laughing]ひ、ひとこと？　えっと……」
+夏帆は、ちらりと俺の方を見た。それから、沖の灯台岩の方を。
+kaho:normal「[soft, determined]……十年ぶりに、海で泳ぎます。あの岩まで、行ってきます」
+shiori:smile「[warm, calm]ありがとうございました。明日、島じゅうで応援しています」
+カチ、とスイッチが切れる音。
+shiori:blush「[flustered, rapid]あっ、あの、ありがとうございました！　が、がんばってください！」
+@hide shiori
+栞は、ぺこりと頭を下げて、ぱたぱたと走っていった。
+@show kaho smile center
+kaho「[amused, fond]栞ちゃん、マイク持つと別人じゃろ」
+minato「[impressed]……プロだな」
+kaho:blush「[shy, soft]十年ぶりに、とか言うてしもうた。……島じゅうに流れるんかな、あれ」
+minato「[teasing]流れるだろうな」
+kaho:angry「[embarrassed]うわー！　じゃあ、もう棄権できんじゃん！」
+文句を言いながら、夏帆の顔は、少しだけ晴れていた。
+
+*k_d6_quarrel
+@bg diner_day fade
+@amb cicadas
+@bgm daily
+昼過ぎ。食堂の手伝いをしていると、奥の座敷で声が上がった。
+mob_m@夏帆の父「[stern, raised voice]……推薦の書類、まだ出しとらんのか。締め切り、九月の頭じゃろうが」
+@show kaho angry center
+kaho「[defensive, sharp]出すかどうか、まだ決めとらんって言うとるじゃろ！」
+mob_m@夏帆の父「[frustrated, gruff]決めるも何も、行けばええんじゃ。店のことは心配すな」
+kaho「[angry, trembling]心配するよ！　お母さんもおらんのに、お父さん一人で、どうやって回すん！」
+mob_m@夏帆の父「[firm]わしが何とかする。お前が気にすることじゃない」
+kaho:cry「[shouting, tearful]……そうやって、いっつも、あたしの話、聞かんのじゃけえ！」
+@hide kaho
+@se door_slide
+@se running
+夏帆が、店の引き戸を叩きつけるように開けて、飛び出していった。
+残された親父さんは、しばらく包丁を持ったまま固まっていた。
+mob_m@夏帆の父「[tired, regretful]……湊くん。すまんが、あいつ、頼めるか」
+minato「[calm]……はい」
+
+@bg beach_evening fade
+@amb waves
+@bgm sad
+夏帆は、すぐに見つかった。
+島で一人になれる場所なんて、たいてい海しかない。
+浜の端の、テトラポッドの陰。夕日がもう、海に半分沈みかけていた。
+@show kaho sad center
+kaho「[sniffling, quiet]……なんで分かったん」
+minato「[gentle]かくれんぼ、得意だったんだろ。俺」
+kaho「[weak laugh]……ずるい」
+夏帆のとなりに座った。テトラポッドのコンクリートが、まだ昼の熱を持っていた。
+kaho「[soft sigh][quiet, conflicted]……あたしね、本当は、東京行きたいんよ」
+kaho「[earnest, trembling]もっと速くなりたい。もっと強い人と泳ぎたい。島の中だけで終わりたくない」
+kaho「[sad, guilty]でも、あたしが出ていったら、お父さんは一人になる。あの子との約束も、置いたまんまになる」
+kaho「[choked]……あたしだけ、逃げるみたいで」
+逃げる。その言葉が、胸の奥に刺さった。
+minato「[hesitant, quiet]……俺さ。この夏、親に島に送られてきたって話、したっけ」
+kaho:surprised「[surprised, soft]……ううん。ハルさんの腰のお手伝いって」
+minato「[calm, bitter]それもある。でも本当は、両親が離婚の話してて、俺が家にいると、話がややこしくなるから」
+minato「[wry]要するに、邪魔だったんだよ。俺」
+夏帆が、息をのむ音がした。
+minato「[quiet, reflective]東京にいるときさ、俺、ずっとヘッドホンして部屋にこもってた」
+minato「[soft sigh][quiet]親が言い争ってる声、聞こえないふりして。どっちの味方もしないで。何も言わないで」
+minato「[self-deprecating]大人ぶって、冷めたふりしてたけど……あれは、逃げてたんだと思う」
+minato「[earnest]だから、夏帆の言ってること、たぶん、少し分かる」
+minato「[gentle, firm]でもさ。夏帆は、逃げてないよ。怖いのに、毎朝、海に入ってる」
+minato「[soft]逃げてるやつは、あんな顔で海に入らない」
+@show kaho cry center
+夏帆は、膝に顔をうずめた。
+肩が震えている。波の音にまぎれて、小さな嗚咽が聞こえた。
+@amb rain
+@se thunder
+@bgm stop
+ぽつり、と頬に冷たいものが当たった。
+空を見上げると、いつの間にか、黒い雲が岬の方から広がってきていた。
+@show kaho sad center
+kaho「[tired, small voice]……明日、やっぱり、やめようかな」
+kaho「[hopeless, quiet]二十メートルで精一杯なんよ。一キロなんて、無理に決まっとる」
+kaho「[trembling]……また、途中で止まったら。今度こそ、誰も助けてくれんかったら」
+雨が強くなる。夏帆の声が、雨音にかき消されそうだった。
+俺は――。
+
+@choice
+- 「一緒に泳ぐ。俺がとなりにいる」 => k_good_choice | kaho+=1
+- 「もうやめよう。無理しなくていい」 => k_normal
+
+*k_good_choice
+@bgm emotional
+minato「[firm, earnest]……一緒に泳ぐ」
+@show kaho surprised center
+kaho「[surprised, soft]……え？」
+minato「[determined]明日、俺も泳ぐ。全部は無理でも、行けるところまで、となりにいる」
+minato「[gentle, firm]止まったら、俺が声かける。それでも動けなかったら、引っ張って帰る」
+minato「[quiet, earnest]十年前、その子のとなりに、誰もいなかったなら。……明日は、夏帆のとなりに、俺がいる」
+kaho:cry「[tearful, trembling]……なにそれ。かっこつけすぎ」
+minato「[embarrassed]……うるさい」
+kaho:smile「[crying and laughing]……でも、うん。……うん」
+夏帆は、ずぶ濡れの顔で、笑った。
+雨に濡れているのか、泣いているのか、もう分からなかった。
+kaho「[soft, determined]泳ぐ。明日、泳ぐよ。あの岩まで」
+その夜、夏帆は親父さんと、店の座敷で遅くまで話していたらしい。
+何を話したのかは、聞かなかった。
+
+*k_d6_call
+@bg engawa_night fade
+@amb night_insects
+@bgm night
+雨は、夜になってやんだ。
+縁側で、濡れた庭を眺めながら、俺はスマホの画面をにらんでいた。
+「母さん」。その文字を、十分くらい見ていた。
+夏帆に、逃げてないと言った。偉そうに。
+だったら、俺は。
+@se phone
+呼び出し音が、三回鳴った。
+@voicefx phone mob_f
+mob_f@母さん「[surprised, tired]……湊？　どうしたの、こんな時間に。何かあった？」
+minato「[hesitant, quiet]……いや。何もない。……何もないけど」
+minato「[soft inhalation][earnest, nervous]母さんと父さんのこと。俺、ずっと聞こえないふりしてた」
+minato「[quiet, earnest]どっちの味方とか、そういうのはできないけど。……ちゃんと、話、聞かせてほしい。帰ったら」
+電話の向こうで、長い沈黙があった。
+mob_f@母さん「[choked, soft]……うん。ごめんね、湊。……ちゃんと、話す」
+mob_f@母さん「[tearful, gentle]そっちは、楽しい？」
+@voicefx off
+minato「[warm, soft]……うん。楽しいよ」
+電話を切ると、手のひらが汗でびっしょりだった。
+たったこれだけのことに、ずいぶん長くかかった。
+夏帆の十年に比べたら、短いのかもしれないけれど。
+@se wind_chime
+雨上がりの空に、星がいくつか出ていた。
+岬の方は、真っ暗だった。
+
+*k_d7
+@bgm stop
+@amb stop
+@chapter 八月十六日（日）
+@bg house_ext fade
+@amb cicadas
+@bgm morning
+朝五時半。玄関を開けると、夏帆がもう門の前に立っていた。
+今日は、ノックもなかった。
+@show kaho normal center
+kaho「[nervous, quiet]……おはよ」
+minato「[surprised]早すぎるだろ。スタート、九時だぞ」
+kaho:blush「[embarrassed, soft]眠れんかったんよ。……三時くらいから、天井の木目、数えとった」
+minato「[dry]何個あった」
+kaho:laugh「[laughing, nervous]百二十七個。……って、数えたん、ほんまに言わせんでよ」
+@show haru smile right
+haru「[warm, cheerful]夏帆ちゃん、ちょうどええわ。おにぎり、握っといたけえ。食べて行きんさい」
+kaho:surprised「[surprised, touched]え……ハルさん、これ、昔の」
+haru「[warm, nostalgic]梅とおかか。夏帆ちゃん、ちっちゃい頃からこれじゃったろう」
+夏帆は、おにぎりを両手で持ったまま、しばらく黙っていた。
+kaho:smile「[tearful, soft]……覚えとってくれたんじゃ」
+haru「[gentle, warm]覚えとるよ。島のもんはね、みんな、夏帆ちゃんが泳ぐんを待っとったんよ」
+kaho「[soft inhalation][determined, soft]……うん。いただきます」
+大きな口でおにぎりにかじりつく夏帆を見て、ばあちゃんは目を細めた。
+俺も一個もらった。梅干しが、びっくりするくらい酸っぱかった。
+
+@bg beach_day fade
+@amb crowd
+@bgm festival
+遠泳大会の朝は、昨日の雨が嘘みたいに晴れた。
+浜には、島じゅうの人が集まっていた。焼きとうもろこしの屋台まで出ている。
+参加者は十二人。ほとんどが漁師の若い衆と、中学生。女子は夏帆一人だった。
+@show genzo normal right
+genzo「[gruff]おう、坊主。お前がボートに乗るんか」
+minato「[surprised]源三さん……伴走、やってるんですか」
+genzo:smile「[gruff, dry]毎年じゃ。この海を一番知っとるんは、わしじゃけえの」
+genzo:normal「[gruff, serious]途中まで並んで泳いで、きつうなったらボートに上がれ。無理はさせん」
+minato「[earnest]……はい。お願いします」
+@hide genzo
+@show kaho normal left
+スタートラインの近くで、夏帆はゴーグルを額に上げて、沖を見ていた。
+灯台岩。その向こうの、白い灯台。
+kaho「[nervous, quiet]……みーくん」
+minato「[calm]ん」
+kaho:smile「[soft, nervous smile]手、貸して」
+差し出された手を握ると、夏帆の指は、少し冷たかった。
+ぎゅっと、一回だけ強く握って、夏帆は手を離した。
+kaho「[determined, bright]よし。行ってきます」
+minato「[warm]ああ。行こう」
+@se shrine_bell
+mob_m@実行委員「[loud, calling out]それでは、凪島遠泳大会、スタート！」
+@hide kaho
+@se dive
+@amb waves
+
+@cg cg_kaho_swim fade
+@bgm emotional
+夏帆が、水を蹴った。
+最初の百メートルは、きれいなクロールだった。並んで泳ぐ俺は、あっという間に置いていかれた。
+……速すぎる。
+三百メートルで、俺は源三さんのボートに引き上げられた。情けないが、それが約束だ。
+genzo「[gruff, focused]……ええ泳ぎじゃ。あの子の母ちゃんにそっくりじゃ」
+ボートの上から、夏帆の背中を追いかけた。
+腕が水をつかむ。また、つかむ。灯台岩が、少しずつ近くなる。
+五百メートル。
+六百メートル。
+@bgm stop
+@se heartbeat
+……七百メートルのあたりで、夏帆の腕が、止まった。
+minato「[alarmed]……夏帆！」
+立ち泳ぎ。顔だけが、水面から出ている。
+浜から三十メートルの、あのときと同じだ。
+下を見ている。真っ暗な、海の底を。
+genzo「[gruff, calm]……ボート、寄せるか」
+minato「[urgent, firm]待ってください！」
+俺は、ボートのへりから身を乗り出した。
+minato「[shouting, earnest]夏帆！　下じゃない、前だ！　灯台を見ろ！」
+minato「[shouting, determined]俺はここにいる！　どこにも行かない！　だから――」
+minato「[desperate, shouting]行け、夏帆！」
+@se splash
+@bgm emotional
+夏帆の顔が、上がった。
+まっすぐ、岬の方を見ていた。
+腕が、また、水をつかんだ。
+……八百。九百。
+最後の百メートルは、ほとんど泳ぎじゃなかった。それでも、夏帆は止まらなかった。
+@se splash
+@bg beach_day fade
+@amb waves
+夏帆の手が、灯台岩の、ぬるぬるした岩肌に触れた。
+ボートを寄せると、夏帆は岩にしがみついたまま、肩で息をしていた。
+@show kaho cry center
+kaho「[gasping, laughing and crying]……っ、は……着い、た……着いたよ……」
+minato「[choked, warm]ああ。……着いた」
+夏帆は、岩の上で顔を上げた。
+すぐ目の前に、岬の灯台がそびえていた。
+@bgm akari_theme
+kaho:surprised「[breathless, surprised]……あ」
+夏帆が、灯台を見上げたまま固まった。
+kaho「[stunned, whisper]<whisper>……あかり？</whisper>」
+minato「[confused]え？」
+俺も見上げた。灯台の手すり。白い壁。青い空。
+……誰もいない。
+kaho:sad「[dazed, soft]……ううん。なんでもない。今、手すりのとこに、白い服の子が……手、振っとった気がして」
+白い服。
+胸の奥で、何かがひどく痛んだ。
+kaho:smile「[tearful, soft smile]……見とってくれたんかな。あの子」
+夏帆は、灯台に向かって、小さく手を振り返した。
+俺には、やっぱり、何も見えなかった。
+
+*k_d7_goal
+@bg beach_day fade
+@amb crowd
+@bgm kaho_theme
+ボートで浜に戻ると、拍手と歓声が待っていた。
+完泳者は十二人中、十人。夏帆の順位は九位だった。
+それでも、浜でいちばん大きな拍手をもらったのは、夏帆だった。
+mob_m@夏帆の父「[choked, loud]夏帆ぉ！　ようやった！　ようやったのう！」
+@show kaho laugh left
+kaho「[laughing, embarrassed]お父さん、泣きすぎ！　恥ずかしいけえ、やめて！」
+親父さんは、タオルを夏帆の頭にかぶせて、その上からわしわしとなでていた。
+夏帆も、タオルの下で泣いているのが、肩の震えで分かった。
+@show haru smile right
+haru「[warm, moved]湊。……ありがとうね」
+minato「[confused]なんで、ばあちゃんが礼を言うんだよ」
+haru「[soft, tearful]ずっと、見とったけえね。あの子が、浜で海を見とるだけの十年を」
+@hide haru
+@show genzo smile right
+genzo「[gruff, warm]坊主。……いや、湊」
+genzo「[gruff, soft]ボートの上で、ええ声出しとったの。あれは、届いとった」
+源三さんに名前で呼ばれたのは、初めてだった。
+genzo:normal「[gruff, wistful]……灯台はの、帰ってくる船のためにある。人もおんなじじゃ。帰ってくる場所を照らすもんがおらんと、人は迷う」
+genzo「[gruff, quiet]今日のお前は、ちいと灯台じゃったの」
+そう言って、源三さんは照れくさそうに背中を向けて、ボートの片づけに戻っていった。
+
+*k_d7_toro
+@bg shrine_festival fade
+@amb crowd
+@bgm festival
+夕方。神社から港へ、提灯の列が続いていた。
+灯籠流しは、お盆に帰ってきたご先祖さまを、海へ送り返す行事だ。
+四日前に三人で作った灯籠を、夏帆は大事そうに抱えていた。
+@show kaho smile center
+kaho「[soft, cheerful]なに書いたか、見たい？」
+minato「[curious]見ていいのか」
+kaho:blush「[shy, playful]だめ。……って言おうと思ったけど、ええよ。みーくんには」
+灯籠の和紙に、夏帆の丸い字で書いてあった。
+――ごめんね。ありがとう。やっと、泳げたよ。
+@bg port_night fade
+@amb waves
+@cg cg_toro slow
+@bgm memory
+港の岸壁から、灯籠がひとつずつ、海へ放たれていく。
+オレンジ色の小さな灯りが、黒い海の上をゆっくりと流れていく。
+何百もの灯りが、まるで、帰り道を探しているみたいに。
+kaho「[quiet, tender]……十年、かかってもうた」
+minato「[soft]……うん」
+kaho「[wistful, gentle]あの子、怒っとるかな。それとも、笑っとるかな」
+minato「[gentle]笑ってると思う。……なんとなく、だけど」
+kaho「[soft laugh]なんとなく、かあ」
+夏帆の灯籠が、波に揺られて、岬の方へ流れていった。
+光らない灯台の足もとへ。
+
+*k_d7_confess
+@bg beach_night fade
+@amb waves
+@bgm night
+灯籠流しが終わると、浜で花火が上がる。
+島の花火大会は小さい。十五分で終わる。それでも、島じゅうの人が浜に集まってくる。
+夏帆は、人の少ない浜の端、テトラポッドの近くを選んだ。
+昨日、泣いていた場所だ。
+@show kaho normal center
+kaho「[soft, nervous]……昨日の夜ね、お父さんと話したんよ」
+minato「[gentle]うん」
+kaho「[calm, warm]推薦、受けることにした。店は、お父さんが何とかするって。……あたしが帰ってくる場所は、ちゃんと残しとくって」
+kaho:smile「[happy, tearful]『逃げるんじゃない、行くんじゃ』って。……お父さん、たまにええこと言う」
+minato「[warm]……よかったな」
+@se fireworks
+@cg cg_kaho_confess fade
+@bgm emotional
+ドン、と最初の花火が上がった。
+夏帆の横顔が、赤く、青く、照らされる。
+kaho「[soft, earnest]……みーくん」
+kaho「[nervous, halting]みーくんが帰ってきてくれて、となりにおってくれて……あたし、また泳げるようになった」
+kaho「[trembling, earnest]十年前、あたしは約束を破った。でも、今日は、みーくんが約束を守ってくれた。どこにも行かんって」
+kaho「[shy, tender]……だから、あたしも、今度はちゃんと言う。逃げんで、言う」
+@se fireworks
+kaho「[soft inhalation][shy, earnest]……好き。昔から、ずっと。みーくんのことが、好き」
+花火の音が、遅れて胸に響いた。
+いや、響いていたのは、自分の心臓だったかもしれない。
+minato「[flustered, earnest]……俺は、昔のこと、ほとんど覚えてない」
+minato「[soft, sincere]でも、この夏の夏帆のことは、全部覚えてる。朝の海も、かき氷も、今日の泳ぎも」
+minato「[earnest, warm]……俺も、好きだ。今の夏帆が」
+kaho「[crying and laughing]……ずるい。また、ずるいこと言う」
+夏帆が、俺の肩に額を押しつけた。
+潮の匂いと、花火の煙の匂いがした。
+@se fireworks
+@bg beach_night fade
+@show kaho blush center
+kaho「[shy, playful]……東京行っても、会いに来てくれる？」
+minato「[dry, warm]俺、東京住みなんだけど」
+kaho:laugh「[laughing]あ、そうじゃった！」
+二人で笑った。花火の最後の一発が、夜空に大きく開いて、消えていった。
+
+*k_d7_akari
+@bg road_night fade
+@amb night_insects
+@bgm stop
+夏帆を食堂まで送ったあと、俺の足は、自然と岬の方へ向かっていた。
+なぜだか、行かなければいけない気がした。
+@bg lighthouse_night fade
+@amb wind
+@bgm akari_theme
+灯台は、いつもどおり、暗いまま立っていた。
+その足もとの手すりに、白いワンピースが揺れていた。
+@show akari smile center ghost
+akari「[gentle, warm]……こんばんは、みーくん」
+minato「[soft]灯」
+akari「[happy, soft]見てたよ。かほちゃん、泳げたね」
+minato「[surprised]……知ってるのか、夏帆のこと」
+akari「[playful, gentle]知ってるよ。いちごのとこ、いっつもわたしに譲ってくれた子」
+……いちごのとこ。
+昨日の夜、かき氷を前に、夏帆が言っていた。いつも、いちごのところばかり取る子がいた、と。
+@se heartbeat
+minato「[confused, pained]……灯。お前、もしかして――」
+akari:smile「[soft, gentle]しーっ」
+灯は、人差し指を自分の唇に当てた。
+akari「[tender, wistful]いいの。思い出さなくて、いいんだよ」
+akari「[gentle, relieved]みーくんは、かほちゃんのとなりにいてあげて。……かほちゃん、ずっと、ひとりで泣いてたから」
+akari「[warm, soft]今日、やっと笑ってた。わたし、それが見たかったんだ」
+灯の体の輪郭が、夜の中に、少しずつ溶けていく。
+足もとから、小さな光の粒が、ふわりと舞い上がった。
+@se sparkle
+minato「[alarmed]灯……！」
+@show akari sad center ghost
+akari「[soft, wistful]……みーくん、もう大丈夫だね」
+akari「[tender, quiet]ばいばい。……かほちゃんのこと、よろしくね」
+@show akari smile center ghost
+akari「[soft, warm]<whisper>……おかえり、って言えて、よかった</whisper>」
+@hide akari
+@se sparkle
+伸ばした手は、何もつかまなかった。
+光の粒が、灯台の上へ、星の方へ、ゆっくり昇っていった。
+@bgm memory
+手すりには、もう誰もいなかった。
+夜風が、ひどく冷たかった。
+あの子は、誰だったんだろう。
+名前も、声も、確かに知っていたはずなのに。
+思い出そうとするほど、記憶は指のあいだから零れていく。
+ただ、胸の真ん中に、小さな痛みだけが残った。
+灯台の光みたいに、消えない痛みが。
+
+*k_good_epilogue
+@bgm stop
+@amb stop
+@bg black slow
+@chapter 翌年・春
+@bg tokyo_pool fade
+@bgm kaho_theme
+翌年の四月。東京。
+大学の屋内プールには、塩素の匂いと、ホイッスルの音が響いていた。
+観客席の端に座って、俺は第四レーンを見ていた。
+@se dive
+@se splash
+一年生の中で、ひときわきれいなクロールが、水を切って進んでいく。
+腕がしなって、水面をほとんど乱さずに。
+@cg cg_kaho_end fade
+@bgm emotional
+kaho「[breathless, cheerful]みーくーん！　見とった？　自己ベスト！」
+プールサイドから、夏帆がゴーグルを振り回していた。
+コーチに怒られている。全然、懲りていない顔で。
+minato「[warm, amused]……見てたよ。ちゃんと」
+kaho「[happy, energetic]夏休み、一緒に島に帰ろうね！　ハルさんにも、お父さんにも、見せたいし」
+kaho「[soft, warm]……それと、あの灯台にも」
+minato「[gentle]ああ。帰ろう。あの島に」
+あの夏の夜のことを、ときどき思い出す。
+光の粒になって消えた、白いワンピースの女の子のことを。
+名前を呼ぶと、胸が少しだけ痛む。
+でも、その痛みは、どこか温かかった。
+迷ったら、灯りを見て。……誰かが、そう歌っていた気がする。
+@ending kaho_good
+
+*k_normal
+@bgm sad
+minato「[gentle, quiet]……もうやめよう。無理しなくていい」
+@show kaho surprised center
+kaho「[surprised, soft]……え」
+minato「[careful, gentle]二十メートルでも、すごいことだよ。昨日はゼロだったんだから」
+minato「[soft]怖いのに、無理して溺れたら、意味ないだろ。……誰も、夏帆を責めたりしない」
+kaho:sad「[quiet, hollow]……そっか。そう、じゃね」
+夏帆は、笑った。
+いつもの、蓋をするための笑顔で。
+kaho「[forced cheerful, soft]みーくんがそう言うなら、そうする。……ありがと、気ぃつかってくれて」
+その「ありがと」が、なぜか、ひどく遠くに聞こえた。
+雨の中を、俺たちは黙って歩いて帰った。
+
+*k_normal_d7
+@bgm stop
+@amb stop
+@chapter 八月十六日（日）
+@bg beach_day fade
+@amb crowd
+@bgm festival
+遠泳大会の日は、よく晴れた。
+夏帆は、スタートラインには立たなかった。
+浜の端で、ほかの参加者が泳いでいくのを、俺と並んで見ていた。
+@show kaho smile center
+kaho「[light, cheerful]みんな速いねえ。あ、あれ漁協の健ちゃん。去年も一位じゃったんよ」
+minato「[quiet]……そうか」
+kaho「[soft, matter-of-fact]……推薦、断ることにした」
+minato「[surprised]え」
+kaho:normal「[calm, distant]店もあるし。お父さん一人じゃ心配じゃし。……島におるのも、悪くないけん」
+kaho:smile「[light, wistful]海で泳げん水泳選手より、プールで泳げる食堂の娘のほうが、あたしらしいかも」
+本当にそう思っているのか、俺には分からなかった。
+分かっていたのは、俺が昨日、夏帆の背中を押さなかったということだけだ。
+@bg port_night fade
+@amb waves
+@cg cg_toro slow
+@bgm memory
+夜。二人で、灯籠が流れていくのを見た。
+夏帆の灯籠には、何も書いていなかった。
+kaho「[quiet, wistful]……何書けばいいか、分からんくなって」
+minato「[hesitant]……ごめんって、書くんじゃなかったのか。その、友達に」
+kaho「[soft, hollow]うん。そのつもりじゃった。……でも、泳げんかったけえ」
+kaho「[sad, quiet]泳げんまま謝っても、言い訳みたいじゃろ」
+何か言わなきゃいけない気がした。でも、どんな言葉も、昨日の俺が言ったことを取り消せない。
+灯籠の灯りが、ゆっくりと岬の方へ流れていく。
+光らない灯台の足もとへ。
+
+*k_normal_akari
+@bg lighthouse_night fade
+@amb wind
+@bgm akari_theme
+夏帆と別れたあと、俺は一人で岬へ行った。
+灯台の手すりに、白いワンピースが揺れていた。
+@show akari sad center ghost
+akari「[soft, wistful]……こんばんは、みーくん」
+minato「[quiet]灯。……夏帆、今日、泳がなかったよ」
+akari「[gentle, sad]うん。見てた」
+akari「[soft sigh][quiet]かほちゃん、また、ひとりで泣いてたね。……十年前と、おんなじ顔」
+minato「[pained]……俺が、やめようって言ったんだ。それが優しさだと思った」
+akari「[gentle, tender]みーくんは、優しいよ。昔から」
+akari「[wistful, soft]でもね。優しいだけじゃ、届かない灯りもあるんだよ」
+灯は、それ以上何も言わなかった。
+ただ、寂しそうに笑って、海の方を見ていた。
+@hide akari
+@se sparkle
+瞬きをしたら、もう、手すりには誰もいなかった。
+
+*k_normal_end
+@bgm stop
+@amb stop
+@chapter 八月三十一日（月）
+@bg port_day fade
+@amb waves
+@bgm sad
+八月の終わり。ばあちゃんの腰はすっかり良くなって、俺が島を出る日が来た。
+港には、夏帆が見送りに来てくれた。
+@show kaho smile center
+kaho「[cheerful, bright]忘れ物ない？　お土産のじゃこ天、持った？」
+minato「[dry]三回確認した」
+kaho:laugh「[laughing]あはは。みーくん、ほんま変わらんね」
+kaho:normal「[light, matter-of-fact]推薦の返事、昨日、出したよ。……お断りします、って」
+minato「[quiet]……そうか」
+kaho「[soft, steady]後悔はしとらんよ。たぶん。……たぶんね」
+kaho:smile「[gentle, wistful]プールの記録会は、また出るし。店も、あたしがおったら、お父さん楽になるし」
+kaho「[soft, earnest]それに、ここにおったら、みーくんが帰ってきたとき、いちばんに迎えてあげられるじゃろ」
+笑っている。いつもの、明るい夏帆の顔で。
+その笑顔の奥にあるものに、俺はとうとう、触れられなかった。
+@se ferry_horn
+汽笛が鳴った。乗船の合図だ。
+@show kaho sad center
+kaho「[soft, hesitant]……ねえ。また来年、来てくれる？」
+minato「[earnest]来るよ。絶対」
+kaho:smile「[gentle, wistful]……うん。待っとる。この島で、待っとるけん」
+フェリーが岸壁を離れていく。
+夏帆は、ずっと手を振っていた。小さくなっても、ずっと。
+@bg ferry_deck fade
+@amb wind
+甲板から、遠ざかる島を見ていた。
+岬の上に、白い灯台が立っている。
+あの灯台は、今日、取り壊される。
+来年の夏、俺はこの島に帰ってくるだろうか。
+帰ってきたとして、夏帆は、まだあの浜で笑っているだろうか。
+……分からなかった。
+迷ったときに見るはずの灯りは、もう、どこにもなかった。
+@ending kaho_normal
